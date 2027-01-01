@@ -1,0 +1,238 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Lighting and Materials · Raunak Yadav</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#172224;font:17px/1.62 system-ui;--accent:#ebbfed}main{max-width:990px;margin:auto;padding:26px 5% 90px}header,footer{display:flex;justify-content:space-between;gap:18px;text-transform:uppercase;font:bold 12px/1.4 monospace;letter-spacing:.1em}section{background:var(--accent);margin:22px 0;display:grid;grid-template-columns:2fr 1fr;padding:5%;align-items:center;border-radius:16px}svg{width:100%}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}section h1{font-size:clamp(34px,5vw,62px);margin:0 0 15px}section p{margin:0;max-width:445px}article{margin-top:38px;overflow-wrap:anywhere}article h1{font-size:33px}article h2{margin-top:2em;font-size:25px}article h3{margin-top:1.7em}a{color:#005d59;text-underline-offset:3px}nav{display:flex;gap:8px;flex-wrap:wrap}nav a,button{background:#172224;color:white;padding:9px 14px;font:bold 14px system-ui;text-decoration:none;border:0;border-radius:7px;cursor:pointer}nav a:hover,nav a.on,button:hover{background:var(--accent);color:#172224}pre,blockquote{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border-left:5px solid var(--accent);padding:18px;margin:20px 0}pre{font-size:14px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:530px}th,td{padding:11px;border-bottom:1px solid #c7c7bc;text-align:left;vertical-align:top}th{background:#e7e8df}img{max-width:100%}label{display:block;font-weight:bold}textarea{display:block;width:100%;margin:6px 0 16px;border:1px solid #adafa7;border-radius:8px;padding:12px;font:inherit}footer{border-top:1px solid;margin-top:50px;padding-top:20px}li{margin-bottom:6px}
+@media(max-width:620px){section{grid-template-columns:1fr}svg{max-width:160px;margin:18px auto 0}main{padding:16px}body{font-size:16px}}@media print{nav,button,svg{display:none}section{display:block}table{min-width:0;font-size:11px}tr,blockquote{break-inside:avoid}}
+section{background:#4c0a0b;color:#ffedc6;grid-template-columns:1.4fr 1fr;gap:24px;padding:3.6%;overflow:hidden}section .art{display:block;min-width:0}section img{display:block;width:100%;border-radius:6px}nav a{line-height:1.45}blockquote{margin:1.2em 0;border-left:3px solid #9a7254;padding:0 1.1em}section h1{overflow-wrap:anywhere}a:focus-visible,button:focus-visible{outline:3px solid #d95b31;outline-offset:3px}article>p,article>ol,article>ul{max-width:70ch}section h1{font-size:clamp(30px,4.5vw,52px)}@media(max-width:650px){section{grid-template-columns:1fr;gap:12px;padding:18px}section .art{max-width:150px}section p{font-size:15px}article h1{font-size:29px}nav a{padding:9px 10px}main{padding-bottom:64px}}@media print{section .art{display:none}} aside.welcome{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:0 0 20px;background:white;border:1px solid #17222420;border-radius:14px;padding:17px 20px}.welcome p{font-size:15px;line-height:1.4;margin:5px 0 0}.launch{color:white;background:#172224;border-radius:99px;white-space:nowrap;padding:11px 20px;text-decoration:none;font-size:15px;font-weight:700}.launch:hover{background:#235251}.extras{margin:12px 0 0;font-size:15px;display:flex;gap:14px;flex-wrap:wrap}nav a.on{box-shadow:0 0 0 1px #20190025}article[hidden]{display:none}section h1{overflow-wrap:anywhere}@media(max-width:620px){aside.welcome{display:grid;gap:13px}.launch{justify-self:start}section h1{font-size:clamp(25px,7.4vw,32px)}header{font-size:10px;letter-spacing:.05em}}@media print{aside.welcome,.extras{display:none}}</style><main><div style="padding:10px 0;font:600 14px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../Open%20Me.html">← Quick start</a></div><header><span>Animation Field Notes</span><span>Volume 05 / 06</span></header>
+<section><div><h1>Lighting and Materials</h1><p>Separate surfaces with light, roughness and reflection.</p></div><a class="art" href="Notes/Resources/Cover.webp" aria-label="View full cover"><img alt="A tiny technician turns the brass dial on a red enamel radio." src="Notes/Resources/Cover.webp"></a></section><aside class="welcome"><div><strong>Use the Lighting and Materials AI skill</strong><p>Works best in Blender. Animated light study · 60 frames · 30 fps</p></div><a class="launch" href="Notes/AI%20Guide.html">Open AI guide →</a></aside><nav><a href="#n0">Start Here</a><a href="#n1">Shot card</a><a href="#n2">Strip study</a><a href="#n3">Surface tests</a><a href="#brain">Brain</a><a href="#plan">My shot plan</a></nav><div class="extras"><a href="Studio%20handbook.html"><strong>Studio handbook</strong></a><a href="Studio%20handbook.html#part1">5 review prompts</a><a href="AI%20Guide.pdf">Full PDF</a><a href="Notes/AI%20Guide.md">Markdown guide</a><a href="../01%20-%20AI/Optional%20agent/lws-lighting-materials/SKILL.md" download>SKILL.md</a><a href="../02%20-%20Practice/Worksheets/Practice.csv" download>Practice sheet</a></div>
+<article id="n0" hidden><h1>Relay  /  Lighting and materials</h1>
+<p><strong>Raunak Yadav  ·  Field studio 05  ·  20 minutes</strong></p>
+<p>A red radio slowly turns in view. Can you make the brass tuning needle easy to find while a reflection moves across the enamel? The camera does the moving. Your controls are the strip light and the finish.</p>
+<h2>Your first pass</h2>
+<ol>
+<li>Extract the complete pack. Open <a href="../02%20-%20Practice/Relay.blend">Relay.blend</a> from Blender's File menu. Use Blender 4.5 LTS or newer. Save a working copy as Relay A.</li>
+<li>Press Numpad 0 if the camera border is absent. Scrub 1–60. The 30 fps camera move lasts two seconds. The saved solid view uses material colours and hides overlays. To toggle overlays use the overlapping circles at the top of the viewport.</li>
+<li>For a light comparison, select Material Preview, then enable Scene Lights and Scene World in its shading dropdown. Keep the same view mode for every comparison. Solid view alone cannot show these reflections.</li>
+<li>Open <a href="#n2">Strip study</a> for the first experiment. Follow with <a href="#n3">Surface tests</a>, then duplicate the <a href="#n1">Shot card</a> for your own asset.</li>
+</ol>
+<h2>What is in the file</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Select in Outliner</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radio shell</td>
+<td>Shared red Enamel shader</td>
+</tr>
+<tr>
+<td>Needle and two Dial objects</td>
+<td>Metal accents</td>
+</tr>
+<tr>
+<td>Pinstripe</td>
+<td>Pale reference line just below the tuning window</td>
+</tr>
+<tr>
+<td>Strip</td>
+<td>Warm vertical key light</td>
+</tr>
+<tr>
+<td>Horizon</td>
+<td>Cool separation light behind the radio</td>
+</tr>
+<tr>
+<td>Camera</td>
+<td>Keys at frames 1, 30 and 60</td>
+</tr>
+</tbody>
+</table></div>
+<p>The geometry, colours and lights are editable. No imported textures or add-ons are required. The example is a lighting exercise. Its final appearance is yours to evaluate.</p>
+<h2>Workshop files</h2><ul><li><a href="../02%20-%20Practice/Relay.blend">Relay.blend</a></li></ul><h2>Use this on another shot</h2><p>Open the <a href="#brain">Lighting and Materials Brain</a> for a worked example, a review test and a reusable brief.</p><p>The radio illustration illustrates the lighting target. Relay.blend is an editable demonstration scene.</p></article><article id="n1" hidden><h1>Relay  /  Shot card</h1>
+<p><a href="#n0">Home</a>  /  Duplicate this note for each prop.</p>
+<p><strong>Shot name</strong> ____   <strong>What should register first?</strong> ____   <strong>Decision frame</strong> ____</p>
+<p><strong>Surface and history</strong> ____   <strong>Light source in the story</strong> ____   <strong>Finish to protect</strong> ____</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Frame</th>
+<th>A · first thing I notice</th>
+<th>B · first thing I notice</th>
+<th>Edge or marking lost?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>30</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>45</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>60</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Worst intermediate frame</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Only change made</strong> ____   <strong>New value</strong> ____   <strong>Keep A or B and why</strong> ____</p>
+<ul>
+<li>[ ] Both passes used matching exposure, camera and shading mode.</li>
+<li>[ ] A viewer can identify the important marking at phone size.</li>
+<li>[ ] The reflection stays attached through the camera movement.</li>
+<li>[ ] Shared materials only changed where intended.</li>
+<li>[ ] A clean copy of the chosen setup opens without missing assets.</li>
+</ul>
+<h2>AI assistant prompts</h2>
+<p><strong>Plan a test</strong></p>
+<blockquote>
+<p>I am lighting [prop] for [specific action]. The viewer must read [detail] by frame [number]. My area light is [dimensions, position and power]. My material has [metallic, roughness and coat]. Give me two controlled comparisons. For each, specify one variable to change, values to try, what to hold fixed and a visible reason to reject it. Ask for missing information before diagnosing.</p>
+</blockquote>
+<p><strong>Review observations</strong></p>
+<blockquote>
+<p>Here are my recorded A and B observations [paste table]. Identify the earliest frame where the target becomes ambiguous. Separate evidence from assumptions. Suggest one small light adjustment and one independent shader experiment. Do not assume you have seen the frames.</p>
+</blockquote>
+</article><article id="n2" hidden><h1>Steer a highlight with one light</h1>
+<p><a href="#n0">Home</a>  /  Exercise 1  /  8 minutes</p>
+<h2>Set a visual brief</h2>
+<p>Imagine a scene in which a listener needs to notice the station marker before the radio goes silent. The thin gold needle sits slightly right of centre on the black dial. The cream ticks are secondary. Choose frame 30 as the moment when the viewer should clearly see the difference.</p>
+<h2>A  /  Record the existing move</h2>
+<p>Select Strip. In Light Data Properties check Rectangle, 420 W, width 0.55 m and height 3 m. At frame 30 press N and check Location at −2, −3, 3 m. The light aims toward the body. Horizon is a separate 330 W square at 2, 1, 3.2 m. Leave it alone.</p>
+<p>At frames 1, 15, 30, 45 and 60 compare the gap between the warm sheen and the ivory pinstripe. Then inspect every frame near the smallest gap. Record the first and last frame where the stripe disappears into the paint, if any.</p>
+<h2>B  /  Change the strip</h2>
+<p>Save as Relay B. Keep Auto Keying off. In the N panel move Strip X from −2 to −3.2 m. Keep rotation, Y, Z and power fixed. Repeat the five checks with the same zoom and exposure. Moving the source changes distance and angle, so a dimmer stripe by itself tells you little. Look at both position and contrast.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Next controlled change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Needle merges with a pale tick</td>
+<td>Return to A and shift Strip X by only −0.35 m. Check frame 30 again.</td>
+</tr>
+<tr>
+<td>Left side disappears into the room</td>
+<td>Restore A, raise Horizon from 330 to 420 W and compare only the outer silhouette.</td>
+</tr>
+<tr>
+<td>Highlight turns into a narrow hot line</td>
+<td>Try 0.9 m strip width. Record the change in brightness as well as width.</td>
+</tr>
+<tr>
+<td>Both versions read throughout</td>
+<td>Pick the move with the quieter reflection near the dial. Preserve the livelier take for a product reveal.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Transfer the setup</h2>
+<p>For a new object twice as tall, begin with twice the source dimensions and twice the source distance. Try four times the power for a similar starting exposure. Match by eye under the original colour management. Wide area lights and surrounding walls can change the result.</p>
+<p>Continue to <a href="#n3">Surface tests</a>.</p>
+</article><article id="n3" hidden><h1>Three finishes on one shell</h1>
+<p><a href="#n0">Home</a>  /  Exercise 2  /  8 minutes</p>
+<p>Return to Relay A. Select Radio shell and open the Shader Editor. Locate Principled BSDF in Enamel. Duplicate the material with the copy button before each variation. Name each copy after its purpose. Leave the camera and light animation untouched.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Finish</th>
+<th style="text-align:right">Metallic</th>
+<th style="text-align:right">Roughness</th>
+<th style="text-align:right">Coat Weight</th>
+<th style="text-align:right">Coat Roughness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Polished paint</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.12</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.1</td>
+</tr>
+<tr>
+<td>Worn plastic</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.52</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.1</td>
+</tr>
+<tr>
+<td>Clear lacquer</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0.34</td>
+<td style="text-align:right">0.65</td>
+<td style="text-align:right">0.10</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>At frame 30, follow the bright edge around the top corner. Check if the corner stays round when the highlight broadens.</li>
+<li>Compare frames 15 and 45. A sharp second reflection can help distinguish clear lacquer from plain paint. Record “unclear” if you cannot tell.</li>
+<li>Select a Dial. Brass starts at Metallic 0.88 and Roughness 0.25. Changing this shared material affects the needle, supports and plinth trim. To isolate one dial, duplicate its material first. Try Metallic 1 with Roughness 0.16. Compare the dark side against the red body.</li>
+<li>Restore Enamel to Roughness 0.21 and Metallic 0 if you lose the original.</li>
+</ol>
+<h2>Second assignment  /  A prop with history</h2>
+<p>Create a polished centre around a knob on a worn plastic case. Insert a Texture Coordinate node. Connect Object through Vector Math set to Distance, using the second vector to place the wear centre in shell-local coordinates. Try (0.42, −0.37, −0.17) near the upper dial. Feed Distance into Map Range. Set From Min 0.13, From Max 0.31, To Min 0.18 and To Max 0.48. Enable Clamp and connect Result to Roughness. The mesh has applied dimensions, so these distances are in local metres.</p>
+<p>The dial hides the centre. Look for a narrow smoother area just outside it. If the ring looks stamped, add low-strength noise to the distance before Map Range. Check that moving the radio leaves the wear attached.</p>
+<p>Log your selection on the <a href="#n1">Shot card</a>.</p>
+</article>
+<article id="brain" hidden><h1>Lighting and Materials Brain</h1>
+<p><strong>Use the reflection to guide the eye to one important detail.</strong></p>
+<p>Use this note on a new shot. The brief at the end is optional. Fill in the brackets, then use it with an assistant or a collaborator.</p>
+<h2>First pass</h2>
+<p>Choose the feature the viewer must find. Name the surface that can hide it and the light responsible. Fix the exposure and camera path before making comparisons.</p>
+<h2>In this workshop</h2>
+<p>The radio’s gold needle needs to stay distinct from the glass and enamel. Compare frames 1, 15, 30, 45 and 60. Inspect the neighbouring frames wherever the strip reflection approaches the ivory trim.</p>
+<p><a href="#n2">Open the worked lesson</a></p>
+<h2>Review the shot</h2>
+<p>At the tightest overlap, cover the rest of the radio. Can you still tell which edge is glass, which is trim and where the needle points? Record the first frame where the answer changes.</p>
+<h2>Change one thing</h2>
+<p>Keep the light fixed and vary only the enamel roughness. Restore the finish, then move only the strip. A wider reflection and a displaced reflection solve different problems.</p>
+<h2>Reusable brief</h2>
+<blockquote>
+<p>Plan a product lighting test for [object] where the viewer must find [detail] as [camera move] happens. Identify one hero surface, one supporting surface and a small accent. For each, choose a real material reference and explain one light response that makes it recognisable.</p>
+</blockquote>
+<blockquote>
+<p>Describe a strip light and a separation source using positions relative to the product. Give a plausible starting finish for each surface and label it as a starting value. Keep geometry, exposure and camera timing fixed. Compare one roughness change and one light position change in separate copies.</p>
+</blockquote>
+<blockquote>
+<p>Return a shot log with five frame samples, feature visibility, reflection position, suspected cause and one next change. Include a check for texture scale, UV stretching and clipped highlights.</p>
+</blockquote>
+<p><a href="#n0">Start Here</a></p>
+</article>
+<article id="plan" hidden><h1>My shot plan</h1><p>Make a copy for each shot. Download your notes before closing this page. Nothing is uploaded.</p><label>Shot name<textarea name="Shot name" rows=2></textarea></label><label>Hero material<textarea name="Hero material" rows=2></textarea></label><label>Key direction<textarea name="Key direction" rows=2></textarea></label><label>Roughness contrast<textarea name="Roughness contrast" rows=2></textarea></label><label>Reflection path<textarea name="Reflection path" rows=2></textarea></label><label>Exposure check<textarea name="Exposure check" rows=2></textarea></label><button onclick="save()">Download plan (.md)</button></article>
+<footer><span>Raunak Yadav</span><span>Lighting and Materials · Workshop 05</span></footer></main>
+<script>
+function show(){let h=location.hash||'#n0';if(![...document.querySelectorAll('article')].some(a=>'#'+a.id===h))h='#n0';document.querySelectorAll('article').forEach(a=>a.hidden=('#'+a.id!==h));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash===h));if(location.hash)document.querySelector('nav').scrollIntoView({block:'start'})}
+function save(){let m='# Lighting and Materials\n';document.querySelectorAll('textarea').forEach(t=>m+='\n## '+t.name+'\n\n'+t.value+'\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([m],{type:'text/markdown'}));a.download='Lighting and Materials - Shot plan.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+onhashchange=show;show()
+</script></html>

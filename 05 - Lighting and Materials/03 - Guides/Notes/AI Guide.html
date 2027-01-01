@@ -1,0 +1,107 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lighting and Materials · AI guide</title><style>:root{--tone:#681e2a}*{box-sizing:border-box}body{margin:0;background:#eeede8;color:#15202b;font:16px/1.52 'Segoe UI',Arial,sans-serif}main{max-width:925px;margin:0 auto;padding:28px 20px 54px}a{color:var(--tone);text-underline-offset:3px}header,.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-weight:650;font-size:14px}article{background:white;padding:clamp(20px,5vw,51px);border-radius:22px;margin:23px 0}h1,h2,h3,p,blockquote{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}h1{font-size:clamp(38px,6.4vw,62px);font-weight:720}h2{font-size:28px;margin:1.4em 0 .47em}h3{font-size:21px;margin:1.15em 0 .46em}p{margin-top:.62em}ol{padding-inline-start:1.42em}li{padding-left:.25em;margin-bottom:.46em}article>*{overflow-wrap:anywhere}.flag{font:700 12px/1.32 Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--tone);margin-bottom:1.4em}.head{display:flex;align-items:center;justify-content:space-between;gap:1em;color:var(--tone)}img{width:27%;border-radius:12px}.head p{font-weight:600;font-size:15px}.head+ p{margin-top:18px}blockquote{padding:16px 19px;background:#f6f5f1;border-left:4px solid var(--tone);margin-top:14px;border-radius:3px 12px 12px 3px}blockquote p{margin:0}table{border-collapse:collapse;font-size:15px;width:100%;margin:18px 0}td,th{border-bottom:1px solid #ccd1d5;text-align:left;vertical-align:top;padding:9px 11px}th{color:var(--tone);background:#f5f6f7}.foot{margin-top:26px;color:#526070;border-top:1px solid #d2d8de;padding-top:14px;font-size:12px}.panel{padding:22px;background:#fff;margin-top:22px;border-radius:22px}.panel h2{margin:0 0 14px}textarea{width:100%;font:inherit;padding:12px;border:1px solid #b7bec6;border-radius:10px;min-height:110px;margin:5px 0 12px;resize:vertical}button,.pill{display:inline-block;border:0;padding:12px 18px;background:var(--tone);color:white;cursor:pointer;border-radius:24px;font:600 15px 'Segoe UI',Arial,sans-serif;text-decoration:none}button+button{background:#eceff2;color:#14232b;margin:5px 0}.panel{scroll-margin-top:16px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600;margin:12px 0}#ready{min-height:235px;font-size:14px}label{font-weight:650}#response{display:block;font-size:14px;font-weight:600;color:var(--tone);margin:.45em 0}pre{white-space:pre-wrap;font:inherit}strong{font-weight:660}@media(max-width:560px){img{width:28%}.head h1{font-size:31px}.head p{font-size:13px}td,th{padding:7px 3px;font-size:13px}header{flex-wrap:wrap}main{padding:16px 12px}h2{font-size:24px}article{padding:18px}}@page{size:A4;margin:0}@media print{body{background:white;font-size:10.6pt;line-height:1.39}header,.panel,details,.web{display:none!important}main{margin:0;padding:0;max-width:none}article{margin:0;padding:15mm 17mm 18mm;border-radius:0;position:relative;min-height:296mm;break-after:page}article:last-of-type{break-after:auto}.head h1{font-size:32pt}.head img{width:34mm}.head p{font-size:11pt}.flag{font-size:9pt;margin-bottom:12px}h2{font-size:17pt;margin:19px 0 9px}h3{font-size:13pt}blockquote{padding:11px 14px}th,td{padding:7px;font-size:10pt}table{margin:15px 0}.foot{position:absolute;bottom:10mm;left:17mm;right:17mm;font-size:9pt}.page2 h1{font-size:30pt}.page2 table{margin-bottom:14px}}</style></head>
+<body><main><div style="padding:10px 0;font:600 14px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../../Open%20Me.html">← Quick start</a></div><header><a href="../Lessons.html">← Workshop</a><a href="#builder">Build prompt ↓</a><a href="../Studio%20handbook.html">Studio handbook</a><a href="../AI%20Guide.pdf">PDF guide</a><a href="AI%20Guide.md">Markdown</a><a href="../../01%20-%20AI/Optional%20agent/lws-lighting-materials/SKILL.md" download>Skill file</a></header>
+<article><div class="flag">Learn With Raunak &nbsp; / &nbsp; Animation workshop 05</div><div class="head"><div><h1>Lighting and Materials</h1><p>Animated light study &nbsp; · &nbsp; 60 frames · 30 fps</p></div><img alt="" src="Resources/Cover.webp"></div><p>Works best in Blender. Blender 4.5 or newer. Use Material Preview with Scene Lights and Scene World enabled to compare reflections.</p>
+<h2>Use this kit with ChatGPT</h2><ol>
+<li>Extract the whole ZIP. In the top folder double-click <strong>Open Me.html</strong>. Enter your idea or keep the example. Choose <strong>Copy full prompt</strong>.</li>
+<li>Start a new conversation in ChatGPT or another assistant. Click the message box, paste with Ctrl + V (⌘ + V on Mac) and send. The message already includes the skill.</li>
+<li>If copying is blocked, open <strong>01 - AI → 1 - Paste in new chat.txt</strong>. Select all, copy and paste the text into a new conversation. This file uses the sample brief.</li>
+<li>Compare the reply with <strong>03 - Guides → AI Guide.pdf</strong>, page 2. Open <strong>02 - Practice → Relay.blend</strong>. Test one decision. Choose <strong>Copy feedback prompt</strong> in Open Me.html or use the text from <strong>01 - AI → 2 - Paste for feedback.txt</strong> in the same chat.</li>
+</ol>
+<p>If your assistant supports skill files, go to <strong>01 - AI → Optional agent</strong>. Attach <strong>lws-lighting-materials/SKILL.md</strong> to your conversation or import the <strong>lws-lighting-materials</strong> folder into your agent’s skills area. Open <strong>First prompt.txt</strong> from Optional agent and paste its contents into the message box. Skip this setup if you used the combined prompt.</p>
+
+
+<h3>Your first message with the skill attached</h3><blockquote>Use the attached Lighting and Materials skill. A moving camera crosses a red enamel radio. Keep its brass needle clear of the main reflection. Give me a one-light comparison and three material tests for the shell.</blockquote>
+<p><strong>Expect</strong> &nbsp;A controlled lighting test, a material settings table and frame numbers to inspect.</p>
+<h2>Using an agent with skill support</h2><p>For an agent that supports SKILL.md, give it the <strong>lws-lighting-materials</strong> folder. If it requests a ZIP, compress that folder by itself. For a project-based agent, place the folder in its documented skills directory and reopen the project if needed. Ask it to use <strong>lws-lighting-materials</strong> with your own brief. If it does not recognize the skill, paste the combined prompt instead.</p>
+<p>In a new conversation supply the instructions again unless your app already has them. A file attachment gives context for the task. It does not train the AI. Keep private files out of the conversation. An AI subscription or tool access is separate from this kit.</p>
+<h3>Keep your work</h3><p>Prefer text files? Start with <strong>Start Here.md</strong> in a text editor or Obsidian. In the HTML workshop, export your plan before closing the tab. Keep the original ZIP and save your changes in a separate folder.</p><div class="foot"><span>Raunak Yadav · Lighting and Materials</span><span>01 / 02</span></div></article>
+<div class="panel" id="builder"><h2>Build your first prompt</h2><label for="idea">Your scene</label><textarea id="idea" placeholder="A wristwatch under a shop light has a second hand that disappears in the glare.">A moving camera crosses a red enamel radio. Keep its brass needle clear of the main reflection. Give me a one-light comparison and three material tests for the shell.</textarea>
+ <button id="copy" type="button">Copy prompt</button> <button id="down" type="button">Save prompt (.txt)</button>
+ <output id="response" aria-live="polite">Includes the full skill. Paste into your AI chat.</output>
+ <details id="details"><summary>Read or select the full prompt</summary><textarea id="ready" aria-label="Full prompt" readonly></textarea></details>
+ <p>Everything here runs on your device. You decide what to send to an AI assistant.</p></div>
+<article class="page2"><div class="flag">Learn With Raunak &nbsp; / &nbsp; Animation workshop 05</div><h1>Keep the needle visible</h1><p>Keep the same 60-frame camera path. Compare the original Strip position with a half-metre shift to the right. At frame 30 check the width of the bright band against the cream pinstripe. Keep the take with fewer obscured frames.</p><table>
+<thead>
+<tr>
+<th>Take</th>
+<th>One change</th>
+<th>Compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Strip X -2 m</td>
+<td>Record visibility at 1, 15, 30, 45, 60.</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Strip X -1.5 m</td>
+<td>Count obscured frames near the closest crossing.</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Roughness 0.12</td>
+<td>Use a copy of Enamel with coat off.</td>
+</tr>
+<tr>
+<td>D</td>
+<td>Roughness 0.52</td>
+<td>Use the same lighting and compare the band width.</td>
+</tr>
+<tr>
+<td>E</td>
+<td>Roughness 0.34, coat 0</td>
+<td>Set coat roughness to 0.10.</td>
+</tr>
+<tr>
+<td>F</td>
+<td>Coat 0.65</td>
+<td>Keep take E settings except for coat weight.</td>
+</tr>
+</tbody>
+</table>
+
+<p class="web"><a href="../../02%20-%20Practice/Worksheets/Practice.csv" download>Save the practice sheet</a></p>
+<h2>Try the exercise</h2><p>Open Relay.blend. Save two copies. Leave Strip at X -2 in the first and move it to X -1.5 in the second. Keep exposure and the camera fixed. Inspect the brass needle at frame 30.</p><p>The lesson works offline. A text chat can plan the shot. Editing a scene requires Blender access or your own manual changes. Work on a copy. The cover is an illustration of the idea.</p>
+<h2>Check the answer</h2><p>Compare the same camera frames with the same exposure. Record the first and last frames where glare hides the needle. A clear result can have zero obscured frames.</p>
+<h3>Ask for a revision</h3><blockquote>Hold the camera and exposure constant. Give me one change to the strip light, then a separate roughness-only test. Tell me how to choose a winner.</blockquote><h3>Light a new surface</h3><p>A wristwatch under a shop light has a second hand that disappears in the glare. Try this as your next brief. Keep the same duration or project scale. Use <strong>Practice.csv</strong> to record one change and what you observe.</p><div class="foot"><span>Raunak Yadav · Lighting and Materials</span><span>02 / 02</span></div></article>
+<details class="panel"><summary>Read the entire skill</summary><h1>Lighting and Materials</h1>
+<p>Use the creator's own topic and constraints. If the brief is sufficient, start directly. Use the example numbers only as a worked case. Preserve the requested duration, medium and format.</p>
+<h2>Choose a visual target</h2>
+<p>Ask what detail must remain readable and when. Derive a frame to inspect, a bright surface that could obscure it and an acceptable shadow detail. For a moving camera, inspect several surrounding frames before adjusting lights. Hold view transform, exposure, camera transform and world fixed between passes.</p>
+<h2>Separate light shape from surface finish</h2>
+<p>Start with the silhouette and finite edges that can catch a highlight. Give a key position, aim, physical dimensions and power in the scale of the actual scene. A rectangular area produces a long band. Move the light to steer it, resize to change its footprint, then rebalance intensity while checking the result. Distinguish a surface highlight from a cast shadow. Preserve dark negative space beside the hero edge.</p>
+<p>For a painted shell, start at metallic 0. For exposed brass, use metallic 1 with an appropriate warm base colour. Compare roughness on duplicates of the same shader. For a clear coat specify Coat Weight and Coat Roughness separately. Give grain, seam and micro-wear direction relative to how the prop is used. Keep small details below the contrast of the storytelling cue. State which surfaces are actually in a supplied file and which finishes are proposed.</p>
+<h2>Deliver a comparison</h2>
+<p>List each light and its purpose, a material table with numerical values, and an A/B protocol that changes one independent variable per pass. For Relay.blend, start with Strip at (-2, -3, 3) m, a 0.55 by 3 m rectangle at 420 W. Keep Horizon fixed. Compare frames 1, 15, 30, 45 and 60. Review the adjacent frames at the closest crossing. Material Preview needs Scene Lights and Scene World. Solid colours cannot validate reflections.</p>
+<p>Compare polished and worn versions of Enamel at roughness 0.12 and 0.52 with coat disabled. To isolate the lacquer, hold roughness at 0.34 and vary Coat Weight from 0 to 0.65 with Coat Roughness 0.10. Report what to look for, leave observations blank until checked and recommend the smallest next change if glare still hides the needle.</p>
+<h2>Practical use</h2>
+<p>When asked to implement in Blender, inspect the available scene, frame rate, active camera, units and actual names first. Work in a separate copy. Preserve the original scene and avoid unrelated settings. Check the result at the review frames, save under a new name and report what changed. With no scene access, give exact manual steps and clearly mark any suggested values. Describe a render as verified only after inspecting it.</p>
+<h2>Revision coaching</h2>
+<p>When asked to improve, invite four or five passes if needed. Start with a draft. Rate the goal, event order, timing or scale, visual clarity and feasibility honestly from 0 to 2 each. Give evidence for each rating. If a category cannot be judged from the supplied material, mark it unverified and withhold a total. Identify the most important weakness. Keep the user’s constraints and change one variable. Ask for a frame, measurement or viewer observation before claiming improvement. Compare the two versions against the same criteria and return the stronger script or plan. If asked for captions, request the final audio or timecodes first and distinguish a rough timing draft from a checked transcript.</p>
+<h2>Example for calibration</h2>
+<p>A moving camera crosses a red enamel radio. Keep its brass needle clear of the main reflection. Give me a one-light comparison and three material tests for the shell.</p>
+<p>Keep the same 60-frame camera path. Compare the original Strip position with a half-metre shift to the right. At frame 30 check the width of the bright band against the cream pinstripe. Keep the take with fewer obscured frames.</p>
+<p>Check the result with this test. Compare the same camera frames with the same exposure. Record the first and last frames where glare hides the needle. A clear result can have zero obscured frames.</p>
+</details>
+</main><script>
+const skill="# Lighting and Materials\n\nUse the creator's own topic and constraints. If the brief is sufficient, start directly. Use the example numbers only as a worked case. Preserve the requested duration, medium and format.\n\n## Choose a visual target\n\nAsk what detail must remain readable and when. Derive a frame to inspect, a bright surface that could obscure it and an acceptable shadow detail. For a moving camera, inspect several surrounding frames before adjusting lights. Hold view transform, exposure, camera transform and world fixed between passes.\n\n## Separate light shape from surface finish\n\nStart with the silhouette and finite edges that can catch a highlight. Give a key position, aim, physical dimensions and power in the scale of the actual scene. A rectangular area produces a long band. Move the light to steer it, resize to change its footprint, then rebalance intensity while checking the result. Distinguish a surface highlight from a cast shadow. Preserve dark negative space beside the hero edge.\n\nFor a painted shell, start at metallic 0. For exposed brass, use metallic 1 with an appropriate warm base colour. Compare roughness on duplicates of the same shader. For a clear coat specify Coat Weight and Coat Roughness separately. Give grain, seam and micro-wear direction relative to how the prop is used. Keep small details below the contrast of the storytelling cue. State which surfaces are actually in a supplied file and which finishes are proposed.\n\n## Deliver a comparison\n\nList each light and its purpose, a material table with numerical values, and an A/B protocol that changes one independent variable per pass. For Relay.blend, start with Strip at (-2, -3, 3) m, a 0.55 by 3 m rectangle at 420 W. Keep Horizon fixed. Compare frames 1, 15, 30, 45 and 60. Review the adjacent frames at the closest crossing. Material Preview needs Scene Lights and Scene World. Solid colours cannot validate reflections.\n\nCompare polished and worn versions of Enamel at roughness 0.12 and 0.52 with coat disabled. To isolate the lacquer, hold roughness at 0.34 and vary Coat Weight from 0 to 0.65 with Coat Roughness 0.10. Report what to look for, leave observations blank until checked and recommend the smallest next change if glare still hides the needle.\n\n## Practical use\n\nWhen asked to implement in Blender, inspect the available scene, frame rate, active camera, units and actual names first. Work in a separate copy. Preserve the original scene and avoid unrelated settings. Check the result at the review frames, save under a new name and report what changed. With no scene access, give exact manual steps and clearly mark any suggested values. Describe a render as verified only after inspecting it.\n\n## Revision coaching\n\nWhen asked to improve, invite four or five passes if needed. Start with a draft. Rate the goal, event order, timing or scale, visual clarity and feasibility honestly from 0 to 2 each. Give evidence for each rating. If a category cannot be judged from the supplied material, mark it unverified and withhold a total. Identify the most important weakness. Keep the user’s constraints and change one variable. Ask for a frame, measurement or viewer observation before claiming improvement. Compare the two versions against the same criteria and return the stronger script or plan. If asked for captions, request the final audio or timecodes first and distinguish a rough timing draft from a checked transcript.\n\n## Example for calibration\n\nA moving camera crosses a red enamel radio. Keep its brass needle clear of the main reflection. Give me a one-light comparison and three material tests for the shell.\n\nKeep the same 60-frame camera path. Compare the original Strip position with a half-metre shift to the right. At frame 30 check the width of the bright band against the cream pinstripe. Keep the take with fewer obscured frames.\n\nCheck the result with this test. Compare the same camera frames with the same exposure. Record the first and last frames where glare hides the needle. A clear result can have zero obscured frames.";
+const slug="lws-lighting-materials";
+
+const el=id=>document.getElementById(id), promptText=el('ready'),idea=el('idea'),output=el('response');
+function generate(){
+ const ok=!!idea.value.trim();
+ el('copy').disabled=el('down').disabled=!ok;
+ output.textContent=ok?'Includes the full skill. Paste into your AI chat.':'Describe the shot first.';
+ promptText.value=ok?'Follow these workshop instructions for my own brief at the end. The example is only a reference.\n\n'+skill+'\n\n## My actual brief\n\n'+idea.value.trim()+'\n\nApply the method to my brief. Keep my subject. Indicate assumptions and what I should verify.':'';
+}
+idea.addEventListener('input',generate);generate();
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(promptText.value);output.textContent='Copied. Paste into a new chat and send.'}
+ catch(e){el('details').open=true;promptText.focus();promptText.select();output.textContent='The full prompt is selected. Use your device’s Copy command.'}
+};
+el('down').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([promptText.value],{type:'text/plain;charset=utf-8'}));a.download=slug+'-prompt.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+</script></body></html>

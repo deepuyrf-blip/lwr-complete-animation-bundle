@@ -1,0 +1,18 @@
+THE MILL   /   STARTER KIT
+
+Attach Animation Brain.md to a new chat or paste its full text first. Choose one prompt. Replace the words in brackets, attach any frames it asks for, then paste it into your AI assistant. Only share material you have permission to share. No upload of the full Blender project is needed.
+
+01   Plan your own reveal
+Use the attached Animation Brain. My object is [object]. Its most recognisable moving part is [part]. My location is [place]. Give me two different 96-frame reveal plans at 30 fps. Use the eight marker numbers from the brief. Choose the plan with the clearest final silhouette and explain the tradeoff in one sentence.
+
+02   Find the early clue
+I have attached stills from frames 30, 54, 65 and 96 of [shot]. At which supplied frame could someone first guess the answer, and what shape gives it away? Separate direct observations from guesses. Suggest one change to staging that keeps scale, light and camera fixed. If the stills are missing, ask for them.
+
+03   Compare two takes
+Here are A and B at frames 65, 77 and 96. I changed the centre axle Y rotation at frame 77 from 0° to +12° in B. Which take makes the wheel easier to follow? Check spoke separation and the final orientation. Do not judge smoothness from stills. Tell me exactly what to watch while playing both at 30 fps.
+
+04   Direct the reaction
+I want a silent reaction to the wheel landing. My actor is [a drawn face / a posed rig]. Give three poses for frames 61, 70 and 83. Describe eye direction, shoulder line and one held pose. Keep the face out of the wheel silhouette. Name the one pose you would remove if the shot feels busy.
+
+05   Review one change
+Use my notes or clips to rate the reveal honestly out of 10. Score attention, silhouette, timing, contact and payoff from 0 to 2 each, with evidence. If anything is unobservable, mark it unknown and withhold the total. Name the biggest weakness. Give me one reversible change, a frame to check, and a reason to keep the original instead.

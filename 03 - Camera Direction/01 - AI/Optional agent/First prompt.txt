@@ -1,0 +1,5 @@
+Use the attached Camera Direction skill for this brief. Track a brass token sliding right towards a slot. The audience should notice the gap before the fall. Give me a three-second portrait camera plan at 24 fps.
+
+Return a camera and target key sheet, a reveal cue and a test for whether the move helps.
+
+State which details are assumed and which you checked.

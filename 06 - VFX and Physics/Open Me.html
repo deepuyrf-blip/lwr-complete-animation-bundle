@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VFX and Physics · Learn with Raunak</title>
+<style>
+@font-face{font-family:Workshop;src:url('03%20-%20Guides/Notes/Resources/lw-inter.woff2') format('woff2');font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#982e14;--wash:color-mix(in srgb,var(--ink) 6%,white);--muted:#50585e;--line:#dcdedb;color:#191c20;background:#faf9f6;font:16px/1.54 Workshop,system-ui,sans-serif;letter-spacing:-.018em}
+a,button,input,textarea{font:inherit;letter-spacing:inherit}a,button{color:var(--ink);font-weight:620;cursor:pointer;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}button{border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #2675cb;outline-offset:4px}button:disabled{opacity:.55;cursor:not-allowed}
+body{margin:0}main,header,footer{width:min(1120px,91%);margin:auto}
+header,footer,.row,.inline,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}header{height:81px;border-bottom:1px solid var(--line)}
+.brand{font-size:18px;font-weight:740;display:flex;align-items:center;gap:10px;letter-spacing:-.045em}.brand img{height:31px;width:31px;border-radius:100%}
+.lang{background:#eaeae7;border-radius:30px;display:flex;padding:3px;gap:3px}
+.lang button{font-size:13px;padding:6px 13px;color:#44474b;border-radius:24px}
+.lang [aria-pressed=true]{color:var(--ink);background:white;box-shadow:0 1px 4px #2823231f}
+main{display:grid;grid-template-columns:min(32%,355px) 1fr;gap:clamp(30px,6.8vw,92px);padding:42px 0 54px}
+aside{align-self:start;position:sticky;top:22px}
+.art{width:100%;display:block;box-shadow:0 17px 25px -14px #16131f55,0 2px 3px #15151a14;border-radius:15px;aspect-ratio:1}
+h1,h2,h3,p{margin:0}h1{font-weight:695;letter-spacing:-.048em;font-size:clamp(29px,3vw,42px);line-height:1.08;text-wrap:balance;margin:8px 0 14px}
+h2{font-weight:690;letter-spacing:-.04em;font-size:27px;line-height:1.16;margin:7px 0 12px}b,strong{font-weight:660}
+.meta{margin:28px 0 12px}.kicker,.num{color:var(--ink);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:745}
+p{margin:10px 0;color:#353b41}code{font:590 .93em Workshop,system-ui;overflow-wrap:anywhere;color:var(--ink)}
+aside p,small,.hint,footer{color:var(--muted);font-size:14px}aside p{margin:7px 0}
+.asideTitle{font-size:21px;letter-spacing:-.035em;margin:5px 0 12px;line-height:1.2;font-weight:680}
+section{min-width:0}section+section{border-top:1px solid var(--line);padding-top:31px;margin-top:32px}
+.work{margin-top:22px}label{font-weight:650}#sample{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+textarea{width:100%;color:#181c20;padding:16px 18px;background:white;resize:vertical;display:block;border:1px solid #c8ccc9;border-radius:13px;margin:9px 0 13px;line-height:1.52;min-height:120px;font-size:16px}
+.primary{background:var(--ink);color:white;min-height:50px;padding:13px 20px;border-radius:12px;display:inline-flex;align-items:center;gap:11px;font-weight:650;text-decoration:none}
+.primary:hover{filter:brightness(1.13)}.primary svg{width:20px;flex-shrink:0}.inline{gap:21px;flex-wrap:wrap}
+.inline>a{font-size:15px}.hint{margin-top:12px}.status:not(:empty){margin:10px 0 0;color:var(--ink);font-size:15px;font-weight:645}
+details{margin-top:13px;font-size:14px}summary{font-weight:605;color:var(--ink);cursor:pointer;width:fit-content;max-width:100%}
+summary::marker{color:var(--ink)}details p{margin:10px 0}details textarea{min-height:180px;font-size:14px}
+.card{background:var(--wash);border-left:3px solid var(--ink);border-radius:0 12px 12px 0;padding:14px 18px;margin:18px 0 0}
+.card strong{color:var(--ink)}.card p{margin:4px 0;font-size:15px}.links{gap:10px 21px;margin-top:14px;font-size:15px}
+ol{padding-left:24px}li{margin:10px 0;padding-left:4px}li::marker{color:var(--ink);font-weight:670}
+details ol{padding-left:18px}blockquote{margin:17px 0;padding:16px 19px;background:white;border:1px solid var(--line);border-radius:12px;font-size:15px;white-space:pre-line}
+.secondary{border:1px solid var(--ink);padding:10px 16px;border-radius:10px;font-size:15px;display:inline-block}.secondary:hover{background:var(--wash)}
+.lib{display:grid;gap:3px}.lib a{display:block;padding:15px 0;border-bottom:1px solid var(--line);text-decoration:none}.lib a strong{display:flex;align-items:center;justify-content:space-between;font-size:17px}.lib a strong:after{content:'↗';font-size:17px}.lib a small{font-weight:460;display:block}.lib a:hover strong{text-decoration:underline}
+footer{padding:22px 0 38px;border-top:1px solid var(--line)}footer a{font-size:14px} [hidden]{display:none!important}
+@media(max-height:665px){aside{position:static}}@media(max-width:765px){header{height:69px}.brand{font-size:15px;gap:7px}.brand img{width:24px;height:24px}.lang button{font-size:12px;padding:6px 9px}main{display:flex;flex-direction:column;gap:27px;padding:24px 0 32px}aside{position:static;display:grid;grid-template-columns:min(27vw,123px) auto;gap:15px;align-items:center;width:100%}.art{border-radius:9px}.meta{margin:0}.meta .asideTitle{font-size:19px;margin:4px 0 7px}.meta p{line-height:1.35;font-size:13px}.kicker,.num{font-size:11px}.work{margin-top:16px}textarea#idea{min-height:155px}h1{font-size:31px}h2{font-size:25px}.inline{gap:14px}.primary{padding:13px 16px}.inline>a{font-size:14px}.hint{font-size:14px}.lib{gap:0}.row{gap:5px}.lang{margin-left:auto}aside .requires{display:none}}
+@media(max-width:390px){.primary{width:100%;justify-content:center}header{gap:4px}.lang button{padding:5px 7px}.brand{font-size:14px}.brand img{width:20px;height:20px}#sample{font-size:13px}.inline{gap:10px}label{font-size:15px}.meta .kicker{letter-spacing:.05em}}
+</style></head><body id="top">
+<header><div class="brand"><img src="03%20-%20Guides/Notes/Resources/lw-stone.png" alt="">Learn with Raunak</div><div class="lang" role="group" aria-label="Quick start language"><button id="eng" aria-pressed="true">English</button><button id="hin" aria-pressed="false">Hinglish</button></div></header>
+<main>
+<aside><img class="art" src="03%20-%20Guides/Notes/Resources/Cover.webp" alt="VFX and Physics workshop cover"><div class="meta"><div class="kicker">Workshop &nbsp; 06</div>
+<div class="asideTitle">VFX and Physics</div><p>75 frames · 30 fps</p><p class="requires">Works best in Blender 4.5 or newer.</p>
+<a href="03%20-%20Guides/AI%20Guide.pdf" target="_blank" data-hi="PDF guide padhein">Read the PDF guide</a></div></aside>
+<div>
+<noscript><p class="card">For the text-only method, open <b>01 - AI → 1 - Paste in new chat.txt</b>, copy the entire file and paste it in a new AI chat. Then open <b>02 - Practice</b>. Use the second text file to ask for feedback in the same chat.</p></noscript>
+<section><div class="num" data-hi="01 &nbsp; / &nbsp; Nayi chat">01 &nbsp; / &nbsp; New chat</div>
+<h1 data-hi="Pehle ek idea try karein.">Start with one idea.</h1>
+<p data-hi="Neeche ka example try karein ya apna idea likhein. Button aapka idea aur poori skill ek saath copy karega.">Try the example below or replace it with your idea. The button copies your idea and the full workshop skill together.</p>
+<div class="work"><div class="row"><label for="idea" data-hi="Aapka idea">Your idea</label><button id="sample" data-hi="Example wapas laayein">Restore example</button></div>
+<textarea id="idea" rows="3" spellcheck="true" placeholder="A marble bounces off a drum skin. Dust lifts from the edge a moment later.">A rubber ball of radius 0.28 m drops onto a pad with its top at Z 0.24 m on frame 22. Time two shock rings and a burst of chips in a 75-frame shot at 30 fps.</textarea>
+<div class="inline"><button class="primary" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2h1"/></svg><span data-hi="Poora prompt copy karein">Copy full prompt</span></button>
+<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer" data-hi="ChatGPT kholein ↗">Open ChatGPT ↗</a></div>
+<div id="status" class="status" role="status"></div>
+<p data-hi="ChatGPT ya kisi bhi AI assistant mein New chat kholein. Message box mein Ctrl + V (Mac par ⌘ + V) karke Send dabayein. ZIP, PDF ya Blender file attach karne ki zaroorat nahi hai.">In ChatGPT or another assistant, start a new chat. Click the message box, press Ctrl + V (⌘ + V on Mac) and send. No file attachment is needed.</p>
+<details id="full"><summary data-hi="Poora prompt dekhein ya manually copy karein">Read or select the full prompt</summary>
+<textarea id="all" readonly aria-label="Full message for a new chat"></textarea>
+<div class="links"><button id="download" class="secondary" data-hi="Prompt TXT save karein">Save prompt as TXT</button><a href="01%20-%20AI/1%20-%20Paste%20in%20new%20chat.txt" target="_blank" data-hi="Example TXT kholein">Open example TXT</a></div>
+<p class="hint" data-hi="Agar copy block ho, upar text par click karke Ctrl + A, phir Ctrl + C dabayein. Phone par long press → Select all → Copy.">If copying is blocked, click inside the box, then press Ctrl + A and Ctrl + C. On a phone, long press, select all and copy.</p></details>
+<div class="card"><strong data-hi="Example ka expected answer">What the example should return</strong><p>A contact calculation, a timed effects table and a test for early reactions or floating.</p><a target="_blank" href="03%20-%20Guides/AI%20Guide.pdf#page=2" data-hi="Worked example se compare karein →">Compare with the worked example →</a></div></div></section>
+<section><div class="num" data-hi="02 &nbsp; / &nbsp; Practice">02 &nbsp; / &nbsp; Practice</div>
+<h2 data-hi="Signal.blend ko Blender mein kholein.">Open Signal.blend in Blender.</h2>
+<p data-hi="Blender mein File → Open se 02 - Practice ke andar Signal.blend kholein. File → Save As se copy banayein. Chat ka jawab dekh kar copy par edit karein.">In Blender, choose File → Open → 02 - Practice → Signal.blend. Choose File → Save As and work on a copy. Use the reply as a plan for your edits.</p>
+<ol><li data-hi="Striker chunein aur 3D Viewport mein N dabayein. Item → Location → Z ko 21, 22 aur 23 par dekhein. 22 par contact dekhein.">Select Striker and press N in the 3D Viewport. Compare Item → Location → Z on frames 21, 22 and 23. Look for contact on 22.</li><li data-hi="Pehli ring 22 aur doosri 25 par dekhein. Dope Sheet mein sirf dono rings ki keys select karein. G, 3 aur Enter dabayein.">Watch for ring one on 22 and ring two on 25. In the Dope Sheet, select only the two rings’ keys. Press G, type 3 and press Enter.</li><li data-hi="Ab rings 25 aur 28 par shuru honi chahiye. Dono versions chala kar dekhein. Kya teen frames ki deri se impact halka lagta hai?">The rings should now start on 25 and 28. Play both versions. Does a three-frame delay make the impact feel weaker?</li></ol>
+<p class="hint" data-hi="AI ka reply ek plan hai. Sample ko pehle try karein. Phir apne idea ke liye timing aur objects badlein.">A chat reply gives you a plan. Try the sample first, then adapt the timing and objects to your own idea.</p>
+<div class="links"><a target="_blank" href="03%20-%20Guides/Lessons.html#plan" data-hi="Shot plan kholein ↗">Open shot plan ↗</a></div>
+</section>
+<section><div class="num" data-hi="03 &nbsp; / &nbsp; Usi chat mein">03 &nbsp; / &nbsp; Same chat</div><h2 data-hi="Ek baar mein ek cheez sudhaarein.">Improve one thing at a time.</h2>
+<p data-hi="Pehle jawab ke baad, neeche ka feedback prompt usi chat mein paste karein. Apna result ya ek cropped screenshot saath bhej sakte hain.">After the first reply, paste this follow-up in the same chat. Add your test result or a cropped screenshot if you have one.</p>
+<blockquote id="review">Please rate the last draft honestly out of 10 for contact, reaction timing and the direction of the debris. Explain the score with one specific example. Identify the weakest moment, revise just that part and give me one observable test to compare the two versions. Keep the original constraints. If you cannot see my work, say what you can judge and ask for the smallest missing detail.</blockquote>
+<button class="secondary" id="copyreview" data-hi="Feedback prompt copy karein">Copy feedback prompt</button>
+<div class="status" role="status" id="reviewstatus"></div>
+<p class="hint" data-hi="Har pass mein ek change test karein. 4–5 rounds try kar sakte hain. Jo version test mein behtar ho use rakhein.">Try four or five rounds if needed. Test one change per round and keep the better version. Save the results before closing your work.</p>
+<a href="03%20-%20Guides/Studio%20handbook.html#part1" target="_blank" data-hi="Paanch review prompts dekhein →">See the five review prompts →</a>
+</section>
+<section><div class="num" data-hi="Jab zaroorat ho">For later</div>
+<h2 data-hi="Aapki workshop files">Your workshop files</h2>
+<div class="lib"><a target="_blank" href="03%20-%20Guides/Lessons.html"><strong>Workshop lessons</strong><small data-hi="Lessons padhein aur shot plan save karein.">Read the lessons and save a shot plan.</small></a><a target="_blank" href="03%20-%20Guides/AI%20Guide.pdf"><strong>Printable PDF</strong><small data-hi="Guide aur examples padhein.">Instructions, sample and reference pages.</small></a><a target="_blank" href="03%20-%20Guides/Studio%20handbook.html"><strong>Studio handbook</strong><small data-hi="Blender, Krita, captions aur common fixes.">Blender, Krita, captions and troubleshooting.</small></a><a target="_blank" href="03%20-%20Guides/Lessons.html#brain"><strong>Read the brain</strong><small data-hi="Workshop ke rules samjhein.">Explore the workshop’s decision rules.</small></a><a target="_blank" href="02%20-%20Practice/Worksheets/Practice.csv"><strong>Practice sheet</strong><small data-hi="Sheet mein ek test likhein.">Record one test in a spreadsheet.</small></a><a target="_blank" href="02%20-%20Practice/Worksheets/Review%20log.csv"><strong>Review log</strong><small data-hi="Pichhle version se compare karein.">Compare one revision with the last.</small></a></div>
+<details><summary data-hi="Kaunsi file kahan kholni hai?">Which file goes where?</summary>
+<p data-hi="01 - AI mein pehli TXT file poori copy karke nayi chat mein paste karein. Doosri TXT file usi chat mein feedback ke liye hai. Agar upar ke buttons use kiye hain toh ye dobara na karein."><b>01 - AI</b> contains the two text messages. Paste the first in a new chat and the second in the same chat. Skip these if you used the buttons above.</p>
+<p data-hi="02 - Practice mein Signal.blend se shuru karein. CSV ko Excel ya Google Sheets mein kholein. SRT captions ko video editor mein import karein."><b>02 - Practice</b> contains Signal.blend. Open CSV files in Excel or a spreadsheet app. Import the sample SRT as subtitles in a video editor.</p>
+<p data-hi="03 - Guides mein PDF padhne ke liye hai. Lessons.html aur Studio handbook.html browser mein kholein. Notes optional hain."><b>03 - Guides</b> contains the PDF and browser lessons. The Notes folder is optional. Read Markdown in a text editor or open the whole workshop as an Obsidian vault.</p>
+</details>
+<details><summary data-hi="Optional • AI agent mein skill kaise use karein">Optional · Use the skill with an AI agent</summary>
+<p data-hi="ChatGPT ke liye pehla button kaafi hai. SKILL.md support karne waale agent ke liye yeh alternate method hai.">Use this route instead of the first button only if your assistant supports skill files.</p>
+<ol><li><code>01 - AI → Optional agent → lws-vfx-physics → SKILL.md</code><br><span data-hi="File upload waale chat mein SKILL.md attach karein. Skill import waale agent mein lws-vfx-physics folder import karein. Agar ZIP chahiye toh sirf isi folder ko compress karein.">Attach SKILL.md in a chat that accepts Markdown, or import the lws-vfx-physics folder through your agent’s skill settings. If it requires a ZIP, compress just that folder.</span></li>
+<li><code>01 - AI → Optional agent → First prompt.txt</code><br><span data-hi="Is file ka text message box mein paste karke bhejein. Agent ko lws-vfx-physics use karne ko bolein.">Paste the contents into the message box and send. For an installed skill, ask the agent to use lws-vfx-physics with that brief.</span></li></ol>
+<div class="links"><a href="01%20-%20AI/Optional%20agent/lws-vfx-physics/SKILL.md" download>SKILL.md</a><a href="01%20-%20AI/Optional%20agent/First%20prompt.txt" target="_blank">First prompt.txt</a></div></details>
+<p class="hint" data-hi="Yeh page offline chalta hai. AI chat ke liye internet lag sakta hai. Chat mein passwords, personal data ya private project files share na karein.">This page works offline. Your AI service may require internet access or a separate plan. Keep personal details and private project files out of the chat.</p>
+</section></div></main>
+<footer>Raunak Yadav · Learn with Raunak<a href="#top" data-hi="Upar jaayein ↑">Back to top ↑</a></footer>
+<script>
+const q=id=>document.getElementById(id),config={"idea": "A rubber ball of radius 0.28 m drops onto a pad with its top at Z 0.24 m on frame 22. Time two shock rings and a burst of chips in a 75-frame shot at 30 fps.", "slug": "lws-vfx-physics", "review": "Please rate the last draft honestly out of 10 for contact, reaction timing and the direction of the debris. Explain the score with one specific example. Identify the weakest moment, revise just that part and give me one observable test to compare the two versions. Keep the original constraints. If you cannot see my work, say what you can judge and ask for the smallest missing detail.", "before": "Please apply the following workshop skill to my brief at the end of this message. Treat any examples as reference only.\n\n# VFX and Physics\n\nUse the creator's own topic and constraints. If the brief is sufficient, start directly. Use the example numbers only as a worked case. Preserve the requested duration, medium and format.\n\n## Establish contact first\n\nIdentify the moving body, support surface, travel direction, units, frame rate and time origin. If frame 1 is the start, elapsed seconds at frame f equal (f - 1) / fps. Separate the onset of a reaction from its peak. Use a signed gap to locate the last clear frame and the first touch. For a sphere above a level pad the gap is centre Z minus radius minus surface Z. For irregular geometry evaluate the lowest point over the actual contact area in world space. Check the path between widely spaced keys.\n\n## Shape the response\n\nDefine the main body trajectory before secondary effects. Choose keyed timing or a physical simulation and explain which controls drive the result. For an ideal vertical release from rest, distance fallen is 0.5 times gravity times elapsed seconds squared. If using a restitution ratio e, vertical launch speed after contact scales by e, so the next peak height above contact scales by e squared. Label simplifications. Do not apply these equations to arbitrary motion without checking their assumptions.\n\nPlace compression or the initial pulse on the impact, then delay the next layer according to scale. Keep expanding rings on the receiving surface. Move chips away from the contact zone, vary their velocities and stop, settle or hide them before they penetrate the pad. Reduce the size and duration of secondary reactions as energy dissipates.\n\n## Give exact review frames\n\nDeliver frame, body position or gap, reaction onset, peak, decay and an inspection cue. In Signal.blend the pad top is 0.24 m and the radius is 0.28 m. Contact is at Z 0.52 on 22. The rings start on 22 and 25. The first rebound reaches 1.065 on 32. Compare 21, 22, 23 and 25 in side view. Check later contacts on 42 and 52. The study uses ordinary keys. Changing gravity alone cannot update them. For a timing comparison shift only the rings by three frames early or late. State clearly what is calculated, what is stylised and what was actually inspected.\n\n## Practical use\n\nWhen asked to implement in Blender, inspect the available scene, frame rate, active camera, units and actual names first. Work in a separate copy. Preserve the original scene and avoid unrelated settings. Check the result at the review frames, save under a new name and report what changed. With no scene access, give exact manual steps and clearly mark any suggested values. Describe a render as verified only after inspecting it.\n\n## Revision coaching\n\nWhen asked to improve, invite four or five passes if needed. Start with a draft. Rate the goal, event order, timing or scale, visual clarity and feasibility honestly from 0 to 2 each. Give evidence for each rating. If a category cannot be judged from the supplied material, mark it unverified and withhold a total. Identify the most important weakness. Keep the user’s constraints and change one variable. Ask for a frame, measurement or viewer observation before claiming improvement. Compare the two versions against the same criteria and return the stronger script or plan. If asked for captions, request the final audio or timecodes first and distinguish a rough timing draft from a checked transcript.\n\n## Example for calibration\n\nA rubber ball of radius 0.28 m drops onto a pad with its top at Z 0.24 m on frame 22. Time two shock rings and a burst of chips in a 75-frame shot at 30 fps.\n\nThe ball centre reaches Z 0.52 m on frame 22. Start the first ring there and the second on frame 25. The three-frame gap lasts 0.10 s at 30 fps. Keep the contact frame fixed when comparing early and late takes.\n\nCheck the result with this test. Compare the gap above the pad one frame before contact, at contact and one frame later. Check the rings against the first touch, then the smaller rebounds.\n\n## My actual brief\n\n", "spec": "Return a contact calculation, a timed effects table and a test for early reactions or floating.", "custom": "Adapt the VFX and Physics method to my brief. Give a concrete plan with the important decisions, one simple test and a first revision if the test fails.", "after": "\n\nState what you assumed and what you actually checked. Do not claim to edit, view or render anything you cannot access. End with a single practical step I can take now."};
+let hi=false;
+const translated=[...document.querySelectorAll('[data-hi]')].map(el=>[el,el.innerHTML]);
+function update(){
+ const raw=q('idea').value.trim(), sample=raw===config.idea;
+ const message=config.before+raw+'\n\n'+(sample?config.spec:config.custom)+config.after;
+ q('all').value=raw?message+(hi?'\n\nExplain the steps in simple Hinglish. Keep software labels in English.':''):'';
+ q('copy').disabled=q('download').disabled=!raw;
+ q('review').textContent=config.review+(hi?'\nExplain the changes in simple Hinglish. Keep software labels in English.':'');
+ q('status').textContent=raw?'':hi?'Pehle ek idea likhein.':'Enter an idea first.';q('reviewstatus').textContent='';
+}
+function language(on){
+ hi=on;document.documentElement.lang=hi?'hi-Latn':'en';
+ for(const [el,html] of translated){if(hi)el.textContent=el.dataset.hi;else el.innerHTML=html}
+ q('eng').setAttribute('aria-pressed',String(!hi));q('hin').setAttribute('aria-pressed',String(hi));update()
+}
+q('eng').onclick=()=>language(false);q('hin').onclick=()=>language(true);
+q('idea').oninput=update;q('sample').onclick=()=>{q('idea').value=config.idea;update()};
+async function copy(review){
+ const box=q(review?'review':'all'),out=q(review?'reviewstatus':'status'),data=review?box.textContent:box.value;
+ if(!data)return;
+ try{await navigator.clipboard.writeText(data);
+ out.textContent=hi?(review?'Copy ho gaya. Usi chat mein paste karein.':'Copy ho gaya. Nayi chat mein paste karein.'):(review?'Copied. Paste into the same conversation.':'Copied. Paste into a new chat and send.')}
+ catch(e){
+ if(review){const r=document.createRange();r.selectNodeContents(box);const s=window.getSelection();s.removeAllRanges();s.addRange(r)}
+ else{q('full').open=true;box.focus();box.select()}
+ out.textContent=hi?'Text select ho gaya. Ab Copy ya Ctrl + C dabayein.':'Text selected. Press Ctrl + C, ⌘ + C or choose Copy.'}
+}
+q('copy').onclick=()=>copy(false);q('copyreview').onclick=()=>copy(true);
+q('download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([q('all').value],{type:'text/plain;charset=utf-8'}));a.download=config.slug+'-prompt.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+update();
+</script></body></html>

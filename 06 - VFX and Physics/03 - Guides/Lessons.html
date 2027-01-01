@@ -1,0 +1,298 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>VFX and Physics · Raunak Yadav</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#172224;font:17px/1.62 system-ui;--accent:#76dfca}main{max-width:990px;margin:auto;padding:26px 5% 90px}header,footer{display:flex;justify-content:space-between;gap:18px;text-transform:uppercase;font:bold 12px/1.4 monospace;letter-spacing:.1em}section{background:var(--accent);margin:22px 0;display:grid;grid-template-columns:2fr 1fr;padding:5%;align-items:center;border-radius:16px}svg{width:100%}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}section h1{font-size:clamp(34px,5vw,62px);margin:0 0 15px}section p{margin:0;max-width:445px}article{margin-top:38px;overflow-wrap:anywhere}article h1{font-size:33px}article h2{margin-top:2em;font-size:25px}article h3{margin-top:1.7em}a{color:#005d59;text-underline-offset:3px}nav{display:flex;gap:8px;flex-wrap:wrap}nav a,button{background:#172224;color:white;padding:9px 14px;font:bold 14px system-ui;text-decoration:none;border:0;border-radius:7px;cursor:pointer}nav a:hover,nav a.on,button:hover{background:var(--accent);color:#172224}pre,blockquote{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border-left:5px solid var(--accent);padding:18px;margin:20px 0}pre{font-size:14px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:530px}th,td{padding:11px;border-bottom:1px solid #c7c7bc;text-align:left;vertical-align:top}th{background:#e7e8df}img{max-width:100%}label{display:block;font-weight:bold}textarea{display:block;width:100%;margin:6px 0 16px;border:1px solid #adafa7;border-radius:8px;padding:12px;font:inherit}footer{border-top:1px solid;margin-top:50px;padding-top:20px}li{margin-bottom:6px}
+@media(max-width:620px){section{grid-template-columns:1fr}svg{max-width:160px;margin:18px auto 0}main{padding:16px}body{font-size:16px}}@media print{nav,button,svg{display:none}section{display:block}table{min-width:0;font-size:11px}tr,blockquote{break-inside:avoid}}
+section{background:#aafad6;color:#002d27;grid-template-columns:1.4fr 1fr;gap:24px;padding:3.6%;overflow:hidden}section .art{display:block;min-width:0}section img{display:block;width:100%;border-radius:6px}nav a{line-height:1.45}blockquote{margin:1.2em 0;border-left:3px solid #9a7254;padding:0 1.1em}section h1{overflow-wrap:anywhere}a:focus-visible,button:focus-visible{outline:3px solid #d95b31;outline-offset:3px}article>p,article>ol,article>ul{max-width:70ch}section h1{font-size:clamp(30px,4.5vw,52px)}@media(max-width:650px){section{grid-template-columns:1fr;gap:12px;padding:18px}section .art{max-width:150px}section p{font-size:15px}article h1{font-size:29px}nav a{padding:9px 10px}main{padding-bottom:64px}}@media print{section .art{display:none}} aside.welcome{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:0 0 20px;background:white;border:1px solid #17222420;border-radius:14px;padding:17px 20px}.welcome p{font-size:15px;line-height:1.4;margin:5px 0 0}.launch{color:white;background:#172224;border-radius:99px;white-space:nowrap;padding:11px 20px;text-decoration:none;font-size:15px;font-weight:700}.launch:hover{background:#235251}.extras{margin:12px 0 0;font-size:15px;display:flex;gap:14px;flex-wrap:wrap}nav a.on{box-shadow:0 0 0 1px #20190025}article[hidden]{display:none}section h1{overflow-wrap:anywhere}@media(max-width:620px){aside.welcome{display:grid;gap:13px}.launch{justify-self:start}section h1{font-size:clamp(25px,7.4vw,32px)}header{font-size:10px;letter-spacing:.05em}}@media print{aside.welcome,.extras{display:none}}</style><main><div style="padding:10px 0;font:600 14px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../Open%20Me.html">← Quick start</a></div><header><span>Animation Field Notes</span><span>Volume 06 / 06</span></header>
+<section><div><h1>VFX and Physics</h1><p>Give impacts a clear cause, a convincing scale and a settling beat.</p></div><a class="art" href="Notes/Resources/Cover.webp" aria-label="View full cover"><img alt="A turquoise ball hits a brass pad, sending a crown of amber droplets past a technician." src="Notes/Resources/Cover.webp"></a></section><aside class="welcome"><div><strong>Use the VFX and Physics AI skill</strong><p>Works best in Blender. Keyed effects study · 75 frames · 30 fps</p></div><a class="launch" href="Notes/AI%20Guide.html">Open AI guide →</a></aside><nav><a href="#n0">Start Here</a><a href="#n1">Contact math</a><a href="#n2">Impact card</a><a href="#n3">Reaction lab</a><a href="#brain">Brain</a><a href="#plan">My shot plan</a></nav><div class="extras"><a href="Studio%20handbook.html"><strong>Studio handbook</strong></a><a href="Studio%20handbook.html#part1">5 review prompts</a><a href="AI%20Guide.pdf">Full PDF</a><a href="Notes/AI%20Guide.md">Markdown guide</a><a href="../01%20-%20AI/Optional%20agent/lws-vfx-physics/SKILL.md" download>SKILL.md</a><a href="../02%20-%20Practice/Worksheets/Practice.csv" download>Practice sheet</a></div>
+<article id="n0" hidden><h1>Signal  /  VFX and physics</h1>
+<p><strong>Raunak Yadav  ·  Field studio 06  ·  20 minutes</strong></p>
+<p>A turquoise ball hits a brass-trimmed pad. Two rings race outward, a burst of fragments rises, and the ball settles after smaller bounces. Learn to place the first reaction on the frame of contact, then shape the peak and decay.</p>
+<ol>
+<li>Extract the entire folder and open <a href="../02%20-%20Practice/Signal.blend">Signal.blend</a> from Blender's File menu in Blender 4.5 LTS or newer. Save a practice copy.</li>
+<li>Press Numpad 0 if you are outside the camera. Use the Timeline and arrow keys to visit 21, 22 and 23. Select Striker via the Outliner to see its keys. Use the N panel in the viewport to read the location.</li>
+<li>Begin with <a href="#n1">Contact math</a>. Follow with <a href="#n3">Reaction lab</a>. Duplicate the <a href="#n2">Impact card</a> to retime a new shot.</li>
+</ol>
+<p>The scene is 75 frames at 30 fps, a 2.5-second portrait shot. The saved Solid view uses material colours. Toggle overlays with the overlapping circles in the upper right of the viewport. If playback skips, step frame by frame.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Objects</th>
+<th>Editable controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Striker</td>
+<td>Vertical position sampled at each frame</td>
+</tr>
+<tr>
+<td>Target, Trim and Index</td>
+<td>Contact surface and scale reference</td>
+</tr>
+<tr>
+<td>Pulse 1 and Pulse 2</td>
+<td>Scale keys control expanding marks</td>
+</tr>
+<tr>
+<td>Ten Chip objects</td>
+<td>Position, rotation and visibility through scale</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ball uses a calculated trajectory saved as ordinary keys. The rings and chips are stylized cues. There is no simulation cache, script or add-on to install. Changing gravity in Scene Properties will not change these existing keys.</p>
+<h2>Workshop files</h2><ul><li><a href="../02%20-%20Practice/Signal.blend">Signal.blend</a></li></ul><h2>Use this on another shot</h2><p>Open the <a href="#brain">VFX and Physics Brain</a> for a worked example, a review test and a reusable brief.</p><p>The cover illustrates the impact. Signal.blend contains a keyed ball, rings and fragments.</p></article><article id="n1" hidden><h1>Find the first frame that touches</h1>
+<p><a href="#n0">Home</a>  /  Exercise 1  /  8 minutes</p>
+<p>The pad centre is at Z 0.12 m and its thickness is 0.24 m. The upper surface sits at 0.24 m. Striker has a 0.56 m diameter. Its centre at contact is therefore 0.24 + 0.28 = <strong>0.52 m</strong>. The surface detail is an outer ring of markings, clear of the contact point.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Frame</th>
+<th style="text-align:right">Centre Z in metres</th>
+<th>Read the action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align:right">2.92345</td>
+<td>Released from rest</td>
+</tr>
+<tr>
+<td>21</td>
+<td style="text-align:right">0.74345</td>
+<td>Air gap still visible</td>
+</tr>
+<tr>
+<td>22</td>
+<td style="text-align:right">0.52000</td>
+<td>First contact</td>
+</tr>
+<tr>
+<td>32</td>
+<td style="text-align:right">1.06500</td>
+<td>First rebound peak</td>
+</tr>
+<tr>
+<td>42</td>
+<td style="text-align:right">0.52000</td>
+<td>Second contact</td>
+</tr>
+<tr>
+<td>47</td>
+<td style="text-align:right">0.65625</td>
+<td>Second peak</td>
+</tr>
+<tr>
+<td>52</td>
+<td style="text-align:right">0.52000</td>
+<td>Third contact</td>
+</tr>
+<tr>
+<td>54</td>
+<td style="text-align:right">0.54180</td>
+<td>Final small rise</td>
+</tr>
+<tr>
+<td>56–75</td>
+<td style="text-align:right">0.52000</td>
+<td>Settled</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Why the first bounce lasts 20 frames</h2>
+<p>At 30 fps, ten frames to the apex take one third of a second. The rise for gravity 9.81 m/s² is 0.5 × 9.81 × (10 / 30)² = 0.545 m. Add the contact height. The fall takes the same time. The rebound loses energy, so each subsequent peak arrives sooner.</p>
+<p>For your own arc use the frame of impact <strong>F</strong>, frames to the next peak <strong>H</strong>, and local frame number <strong>n = current frame − F</strong>. Between n = 0 and n = 2H, the centre height in metres is</p>
+<pre><code>contact Z + 4.905 × (H² − (n − H)²) / fps²
+</code></pre>
+<h2>Build a firmer landing</h2>
+<p>Save a new copy. Select only Striker. In the Dope Sheet select its keys from 23 through 75 and delete them. Leave the contact key at 22. With the cursor over Location in the N panel press I at each new pose.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Frame</th>
+<th style="text-align:right">Centre Z</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>25</td>
+<td style="text-align:right">0.66715</td>
+<td>Rising</td>
+</tr>
+<tr>
+<td>28</td>
+<td style="text-align:right">0.71620</td>
+<td>Apex</td>
+</tr>
+<tr>
+<td>31</td>
+<td style="text-align:right">0.66715</td>
+<td>Falling</td>
+</tr>
+<tr>
+<td>34</td>
+<td style="text-align:right">0.52000</td>
+<td>Stop</td>
+</tr>
+<tr>
+<td>75</td>
+<td style="text-align:right">0.52000</td>
+<td>Hold</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use Linear interpolation for these sparse practice keys to prevent a dip under the pad. The four segments approximate the arc. For smoother motion calculate intermediate frames with H = 6. Compare how quickly the object feels settled with the original 56-frame landing.</p>
+<p>Next, reopen the original timing for <a href="#n3">Reaction lab</a>.</p>
+</article><article id="n2" hidden><h1>Signal  /  Impact card</h1>
+<p><a href="#n0">Home</a>  /  Duplicate for each new collision.</p>
+<p><strong>Action</strong> ____   <strong>What force starts it?</strong> ____   <strong>What remains after it stops?</strong> ____</p>
+<p><strong>FPS</strong> ____   <strong>Pad top</strong> ____   <strong>Radius</strong> ____   <strong>Contact Z</strong> ____   <strong>First touching frame F</strong> ____</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Cue</th>
+<th>Frame</th>
+<th>Delay from F</th>
+<th>What the viewer should infer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Last visible gap</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Contact</td>
+<td></td>
+<td>0</td>
+<td></td>
+</tr>
+<tr>
+<td>First visible response</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Peak response</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>First rebound peak</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Second contact</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Last visible change</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Delay in milliseconds = 1000 × delay in frames / fps. A negative value means the cue leads the collision.</p>
+<h2>Review at three speeds</h2>
+<ul>
+<li>[ ] Step through F − 1, F and F + 1. The object never visibly penetrates the collider.</li>
+<li>[ ] At slow speed, trace the expanding effect back to its origin.</li>
+<li>[ ] At normal speed, identify the strongest beat without relying on sound.</li>
+<li>[ ] Hide each secondary cue. Keep only those that clarify direction, material or consequence.</li>
+<li>[ ] Reopen the saved copy. Check one contact and one rebound again.</li>
+</ul>
+<p><strong>Decision</strong> ____   <strong>Evidence frame</strong> ____   <strong>One remaining risk</strong> ____</p>
+<h2>AI assistant prompts</h2>
+<blockquote>
+<p>Plan an impact for [object and material] falling from rest onto [surface]. Use [fps], centre release height [m], radius [m] and surface Z [m]. Calculate the time to contact and nearest frame from a start at frame 1. Show units. Ask for missing dimensions. Give me a small table of position keys and one independent surface reaction.</p>
+</blockquote>
+<blockquote>
+<p>My contact is at frame [F]. These are the onset and peak frames for each cue [paste card]. Convert offsets to milliseconds. Flag cues that imply an unintended cause. Give me one test that keeps the camera and actor fixed and a specific frame to inspect. Distinguish a calculated prediction from a measured observation.</p>
+</blockquote>
+</article><article id="n3" hidden><h1>Separate onset from the peak</h1>
+<p><a href="#n0">Home</a>  /  Exercise 2  /  9 minutes</p>
+<p>Keep Striker unchanged. The first pulse reaches a radius of about 0.29 m at frame 22. The next pulse begins three frames later. Chips depart near the rim of the contact zone and disappear when their downward path approaches the pad. The ball moves fastest just before the first ring appears.</p>
+<h2>Three versions of one cause</h2>
+<ol>
+<li>Save a copy for each test. In the Outliner search for Pulse and select both rings. In the Dope Sheet enable Only Show Selected. Confirm the visible channels belong to Pulse 1 and Pulse 2. Press A to select their keys.</li>
+<li>Make <strong>Early</strong> with G, −3, Enter. In a fresh copy make <strong>Late</strong> with G, 3, Enter. Keep an untouched <strong>Sync</strong> copy. Striker and all Chip objects stay fixed.</li>
+<li>Compare at 19, 22, 25 and 31. Three frames at 30 fps equal 100 milliseconds. Look for the first frame where the pad seems responsible for the action.</li>
+</ol>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Version</th>
+<th style="text-align:right">First pulse</th>
+<th>What to look for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Early</td>
+<td style="text-align:right">19</td>
+<td>Can the pad seem to anticipate the ball? This can imply a sensor.</td>
+</tr>
+<tr>
+<td>Sync</td>
+<td style="text-align:right">22</td>
+<td>Does the ring visibly start from the strike?</td>
+</tr>
+<tr>
+<td>Late</td>
+<td style="text-align:right">25</td>
+<td>Does the pulse feel like a separate electronic response?</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Reduce clutter</h2>
+<p>In Sync hide the ten chips in the viewport using their Outliner eye icons. Play through frame 40 once. Restore the chips, hide Pulse 2, then compare again. If a single ring sells the contact, use the extra particles only when they communicate a material breaking or shedding. The eye icons affect the viewport. Use the Outliner render toggles separately if making a final deliverable.</p>
+<h2>Troubleshooting</h2>
+<ul>
+<li><strong>The orb floats.</strong> Verify the pad top plus ball radius before moving any effect. A scaled mesh changes the calculation.</li>
+<li><strong>A pulse seems detached.</strong> The ring is at Z 0.256 m, close to the surface. In side view check the separation before changing the camera.</li>
+<li><strong>The path changes when switching to rigid bodies.</strong> Keep a separate file for simulation. Remove the sphere's location keys, use Active with Sphere collision on the ball and Passive with Cylinder collision on the pad. Start at frame 1, confirm scale, clear the previous bake after changing the setup, then measure the new contact frame. Realign the effects to that frame. A solver has its own restitution and collision margins.</li>
+<li><strong>The burst overwhelms the bounce.</strong> Reduce simultaneous cues first. Compare with the chips hidden before changing the ball's motion.</li>
+</ul>
+<p>Record the result on your <a href="#n2">Impact card</a>.</p>
+</article>
+<article id="brain" hidden><h1>VFX and Physics Brain</h1>
+<p><strong>Make the collision convincing before you add the burst.</strong></p>
+<p>Use this note on a new shot. The brief at the end is optional. Fill in the brackets, then use it with an assistant or a collaborator.</p>
+<h2>First pass</h2>
+<p>Locate the first frame where the two surfaces touch. Put the first visible response there. Delay the secondary response, then let each smaller movement lose energy.</p>
+<h2>In this workshop</h2>
+<p>The pad top is at 0.24 m and the ball radius is 0.28 m. Its centre reaches 0.52 m at frame 22. The first pulse starts there and the second begins at 25. At 30 fps those three frames are a tenth of a second.</p>
+<p><a href="#n1">Open the worked lesson</a></p>
+<h2>Review the shot</h2>
+<p>Compare 21, 22 and 23 with effects hidden. At 21 you should still see air. At 22 the ball reaches the surface. At 23 check the direction of the rebound. Restore the pulses and inspect the same frames.</p>
+<h2>Change one thing</h2>
+<p>Keep the ball keys fixed. Shift both rings three frames early in one copy and three frames late in another. Which one makes the surface feel like the cause?</p>
+<h2>Reusable brief</h2>
+<blockquote>
+<p>Plan an impact shot for [object] striking [surface] at [fps]. State object radius or contact offset, surface height and the direction of travel. Identify missing scale information. For a sphere above a flat horizontal pad, calculate the centre height at first contact from the pad's top plus the radius.</p>
+</blockquote>
+<blockquote>
+<p>Return a frame table for the last visible gap, first contact, first reaction, peak, secondary motion, smaller bounces and final rest. Separate the motion of the object from rings, debris and light. State what, if anything, remains after the impact.</p>
+</blockquote>
+<blockquote>
+<p>Give an effects-off contact check, then compare the first pulse three frames early, on time and three frames late. Keep the main trajectory fixed and explain how to recognise floating, penetration and reactions that anticipate the hit.</p>
+</blockquote>
+<p><a href="#n0">Start Here</a></p>
+</article>
+<article id="plan" hidden><h1>My shot plan</h1><p>Make a copy for each shot. Download your notes before closing this page. Nothing is uploaded.</p><label>Shot name<textarea name="Shot name" rows=2></textarea></label><label>Cause of movement<textarea name="Cause of movement" rows=2></textarea></label><label>First contact frame<textarea name="First contact frame" rows=2></textarea></label><label>Main impulse<textarea name="Main impulse" rows=2></textarea></label><label>Secondary motion<textarea name="Secondary motion" rows=2></textarea></label><label>Settling frame<textarea name="Settling frame" rows=2></textarea></label><button onclick="save()">Download plan (.md)</button></article>
+<footer><span>Raunak Yadav</span><span>VFX and Physics · Workshop 06</span></footer></main>
+<script>
+function show(){let h=location.hash||'#n0';if(![...document.querySelectorAll('article')].some(a=>'#'+a.id===h))h='#n0';document.querySelectorAll('article').forEach(a=>a.hidden=('#'+a.id!==h));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash===h));if(location.hash)document.querySelector('nav').scrollIntoView({block:'start'})}
+function save(){let m='# VFX and Physics\n';document.querySelectorAll('textarea').forEach(t=>m+='\n## '+t.name+'\n\n'+t.value+'\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([m],{type:'text/markdown'}));a.download='VFX and Physics - Shot plan.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+onhashchange=show;show()
+</script></html>

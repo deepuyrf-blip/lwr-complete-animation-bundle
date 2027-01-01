@@ -1,0 +1,5 @@
+Use the attached World Building skill for this brief. Stage a keeper carrying a 0.90 m wide case through two crates towards a lighthouse. Check the gap from a walking view and a high survey view. Give dimensions in metres.
+
+Return a measured plan of the path, two camera checks and a list of details to add after the route works.
+
+State which details are assumed and which you checked.

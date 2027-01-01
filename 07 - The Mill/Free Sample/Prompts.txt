@@ -1,0 +1,12 @@
+THE MILL   /   FREE STUDY
+
+Choose one prompt. Replace the words in brackets, attach any frames it asks for, then paste it into your AI assistant. Only share material you have permission to share. No upload of the full Blender project is needed.
+
+01   Write the question
+I am making a silent 3.2-second reveal at 30 fps. A grid becomes a valley. A house appears at frame 54 and a wheel forms beside the falls from about 65. Write three possible opening questions, eight words or fewer each. Avoid naming the wheel or mill. Pick the one the final image answers most clearly and say why.
+
+02   Spot the giveaway
+I first recognised the mill at frame [number] because [visible clue]. The house is readable at 54 and the wheel pieces move into place around 65. Give me one way to reveal the answer later using only the order of the visible clues. Keep the last frame unchanged. Tell me exactly what to check in the comparison.
+
+03   Try a different ending
+My object is [object]. Its ordinary setting is [place]. Its identity depends on [one moving part]. Design a 96-frame silent reveal using the same logic as a house turning into a mill. Give me four rows for frames 1, 30, 54 and 96. Each needs a visible action and what the viewer might think. Finish on a clear answer.

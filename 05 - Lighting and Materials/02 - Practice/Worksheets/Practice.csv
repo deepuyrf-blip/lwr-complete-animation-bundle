@@ -1,0 +1,7 @@
+Take,One change,Compare,Your change,Observed result
+A,Strip X -2 m,"Record visibility at 1, 15, 30, 45, 60.",,
+B,Strip X -1.5 m,Count obscured frames near the closest crossing.,,
+C,Roughness 0.12,Use a copy of Enamel with coat off.,,
+D,Roughness 0.52,Use the same lighting and compare the band width.,,
+E,"Roughness 0.34, coat 0",Set coat roughness to 0.10.,,
+F,Coat 0.65,Keep take E settings except for coat weight.,,

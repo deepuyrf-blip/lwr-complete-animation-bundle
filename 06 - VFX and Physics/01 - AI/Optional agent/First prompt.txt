@@ -1,0 +1,5 @@
+Use the attached VFX and Physics skill for this brief. A rubber ball of radius 0.28 m drops onto a pad with its top at Z 0.24 m on frame 22. Time two shock rings and a burst of chips in a 75-frame shot at 30 fps.
+
+Return a contact calculation, a timed effects table and a test for early reactions or floating.
+
+State which details are assumed and which you checked.

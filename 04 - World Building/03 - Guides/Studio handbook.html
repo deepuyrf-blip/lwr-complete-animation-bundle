@@ -1,0 +1,215 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>World Building · Studio handbook</title><style>:root{--tone:#244c42}*{box-sizing:border-box}body{margin:0;background:#eeede8;color:#15202b;font:16px/1.52 'Segoe UI',Arial,sans-serif}main{max-width:925px;margin:0 auto;padding:28px 20px 54px}a{color:var(--tone);text-underline-offset:3px}header,.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-weight:650;font-size:14px}article{background:white;padding:clamp(20px,5vw,51px);border-radius:22px;margin:23px 0}h1,h2,h3,p,blockquote{margin:0}h1,h2,h3{line-height:1.08;letter-spacing:-.04em}h1{font-size:clamp(38px,6.4vw,62px);font-weight:720}h2{font-size:28px;margin:1.4em 0 .47em}h3{font-size:21px;margin:1.15em 0 .46em}p{margin-top:.62em}ol{padding-inline-start:1.42em}li{padding-left:.25em;margin-bottom:.46em}article>*{overflow-wrap:anywhere}.flag{font:700 12px/1.32 Consolas,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--tone);margin-bottom:1.4em}.head{display:flex;align-items:center;justify-content:space-between;gap:1em;color:var(--tone)}img{width:27%;border-radius:12px}.head p{font-weight:600;font-size:15px}.head+ p{margin-top:18px}blockquote{padding:16px 19px;background:#f6f5f1;border-left:4px solid var(--tone);margin-top:14px;border-radius:3px 12px 12px 3px}blockquote p{margin:0}table{border-collapse:collapse;font-size:15px;width:100%;margin:18px 0}td,th{border-bottom:1px solid #ccd1d5;text-align:left;vertical-align:top;padding:9px 11px}th{color:var(--tone);background:#f5f6f7}.foot{margin-top:26px;color:#526070;border-top:1px solid #d2d8de;padding-top:14px;font-size:12px}.panel{padding:22px;background:#fff;margin-top:22px;border-radius:22px}.panel h2{margin:0 0 14px}textarea{width:100%;font:inherit;padding:12px;border:1px solid #b7bec6;border-radius:10px;min-height:110px;margin:5px 0 12px;resize:vertical}button,.pill{display:inline-block;border:0;padding:12px 18px;background:var(--tone);color:white;cursor:pointer;border-radius:24px;font:600 15px 'Segoe UI',Arial,sans-serif;text-decoration:none}button+button{background:#eceff2;color:#14232b;margin:5px 0}.panel{scroll-margin-top:16px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600;margin:12px 0}#ready{min-height:235px;font-size:14px}label{font-weight:650}#response{display:block;font-size:14px;font-weight:600;color:var(--tone);margin:.45em 0}pre{white-space:pre-wrap;font:inherit}strong{font-weight:660}@media(max-width:560px){img{width:28%}.head h1{font-size:31px}.head p{font-size:13px}td,th{padding:7px 3px;font-size:13px}header{flex-wrap:wrap}main{padding:16px 12px}h2{font-size:24px}article{padding:18px}}@page{size:A4;margin:0}@media print{body{background:white;font-size:10.6pt;line-height:1.39}header,.panel,details,.web{display:none!important}main{margin:0;padding:0;max-width:none}article{margin:0;padding:15mm 17mm 18mm;border-radius:0;position:relative;min-height:296mm;break-after:page}article:last-of-type{break-after:auto}.head h1{font-size:32pt}.head img{width:34mm}.head p{font-size:11pt}.flag{font-size:9pt;margin-bottom:12px}h2{font-size:17pt;margin:19px 0 9px}h3{font-size:13pt}blockquote{padding:11px 14px}th,td{padding:7px;font-size:10pt}table{margin:15px 0}.foot{position:absolute;bottom:10mm;left:17mm;right:17mm;font-size:9pt}.page2 h1{font-size:30pt}.page2 table{margin-bottom:14px}}
+ h1{font-size:clamp(29px,5vw,46px)}pre{white-space:pre-wrap;word-break:break-word;font:14px/1.55 Consolas,monospace;background:#f3f4f2;padding:12px}nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 20px;margin-top:24px}nav a{display:flex;gap:14px;align-items:start;text-decoration:none;border-top:1px solid #d3d8d4;padding-top:9px;font-weight:650}nav b{opacity:.7;font:14px/1.8 Consolas,monospace}a:hover{text-decoration:underline}article>a:last-child{display:inline-block;font-size:14px;margin-top:25px}blockquote button,pre button{display:block;margin-top:12px;padding:8px 14px;font-size:14px}summary{color:var(--tone)}@media print{button,article>a:last-child{display:none}}</style></head>
+ <body><main><div style="padding:10px 0;font:600 14px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../Open%20Me.html">← Quick start</a></div><header><a href="Lessons.html">← Lessons</a><a href="Notes/AI%20Guide.html#builder">Build prompt</a><a href="AI%20Guide.pdf">Full PDF</a><a href="../02%20-%20Practice/Worksheets/Review%20log.csv" download>Review log</a><a href="../02%20-%20Practice/Worksheets/Caption%20sample.srt" download>Caption sample</a></header><article id="contents"><div class="flag">Learn with Raunak &nbsp; · &nbsp; 04</div><h1>World Building</h1><p>Works best in Blender. Start with one draft, then use the five passes to test your idea. The production lessons are optional.</p><nav><a href="#part0"><b>01</b> Your first session</a><a href="#part1"><b>02</b> Five passes</a><a href="#part2"><b>03</b> Test a revision</a><a href="#part3"><b>04</b> Workshop vocabulary</a><a href="#part4"><b>05</b> Draw in Krita</a><a href="#part5"><b>06</b> World and surfaces</a><a href="#part6"><b>07</b> Day and night</a><a href="#part7"><b>08</b> Blender basics</a><a href="#part8"><b>09</b> AI captions</a><a href="#part9"><b>10</b> Export with FFmpeg</a><a href="#part10"><b>11</b> Fix common problems</a></nav></article><article id="part0"><div class="flag">World Building &nbsp; / &nbsp; Your first session</div><h1>Start with one small idea</h1>
+<p>Blender 4.5 or newer for the editable blockout. The scenic cover shows the intended mood. The set is a scale and layout study. The quick start has an English and a Hinglish option. The reference material is in English. You can ask your assistant to explain each step in your preferred language and keep the software labels in English.</p>
+<h2>Open the workshop</h2>
+<p>On Windows, right-click the ZIP and choose Extract All. On macOS, double-click the ZIP. Keep the extracted folders together.</p>
+<ol>
+<li>Extract the whole ZIP. In the top folder double-click <strong>Open Me.html</strong>. Enter your idea or keep the example. Choose <strong>Copy full prompt</strong>.</li>
+<li>Start a new conversation in ChatGPT or another assistant. Click the message box, paste with Ctrl + V (⌘ + V on Mac) and send. The message already includes the skill.</li>
+<li>If copying is blocked, open <strong>01 - AI → 1 - Paste in new chat.txt</strong>. Select all, copy and paste the text into a new conversation. This file uses the sample brief.</li>
+<li>Compare the reply with <strong>03 - Guides → AI Guide.pdf</strong>, page 2. Open <strong>02 - Practice → Beacon.blend</strong>. Test one decision. Choose <strong>Copy feedback prompt</strong> in Open Me.html or use the text from <strong>01 - AI → 2 - Paste for feedback.txt</strong> in the same chat.</li>
+</ol>
+<h2>What should happen?</h2>
+<p>A measured plan of the path, two camera checks and a list of details to add after the route works. Record one useful decision in a copy of <strong>02 - Practice → Worksheets → Practice.csv</strong> and what changed in <strong>Review log.csv</strong>.</p>
+<h2>First exercise</h2>
+<p>In Blender, choose File → Open → 02 - Practice → Beacon.blend. Choose File → Save As and work on a copy. Use the reply as a plan for your edits.</p>
+<ol>
+<li>Select Scale guide. Press N in the 3D Viewport. Under Item → Location, keep X at 0.60 m and Z at 0.07 m.</li>
+<li>Move Y from −1 m to 5 m in small steps. Watch the clearance between the case and each crate. Stop at the tightest point.</li>
+<li>Select Arrival in the Outliner, then use View → Cameras → Set Active Object as Camera. Repeat with Survey and compare the route. No script is needed.</li>
+</ol>
+<h2>Optional agent method</h2>
+<p>If your assistant supports skill files, go to <strong>01 - AI → Optional agent</strong>. Attach <strong>lws-world-building/SKILL.md</strong> to your conversation or import the <strong>lws-world-building</strong> folder into your agent’s skills area. Open <strong>First prompt.txt</strong> from Optional agent and paste its contents into the message box. Skip this setup if you used the combined prompt.</p>
+<h2>Find the lessons</h2>
+<p>In <strong>03 - Guides</strong>, open <strong>Lessons.html</strong> for the chapters and shot plan. Export your plan before closing the page. The Notes folder contains optional Markdown for text editors and Obsidian.</p>
+<p>If you get lost, return to the sample brief. Ask for one manual step, the name of the control to use and what you should see before proceeding.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part1"><div class="flag">World Building &nbsp; / &nbsp; Five passes</div><h1>Ask for a critique you can check</h1>
+<p>You can use the following messages in the same conversation. Start with a script or shot plan. Four or five passes are a useful practice routine. Stop earlier if it works. A high score cannot guarantee a finished video. Keep each version so you can go back.</p>
+<h2>1   Write your brief</h2>
+<blockquote>
+<p>Use my World Building skill. Stage a keeper carrying a 0.90 m wide case through two crates towards a lighthouse. Check the gap from a walking view and a high survey view. Give dimensions in metres. Give me a first draft with clear actions and timings or measurements. Name the one thing the viewer should understand.</p>
+</blockquote>
+<h2>2   Ask for an honest rating</h2>
+<blockquote>
+<p>Rate this draft honestly. Give 0 for missing, 1 for unclear or 2 for clear on each of five checks. Check the goal, the order of events, timing or scale, visual clarity and whether I can build it. Quote evidence for each score. Mark anything you cannot judge as unverified. Identify the biggest weakness. Do not rewrite yet.</p>
+</blockquote>
+<h2>3   Change one thing</h2>
+<blockquote>
+<p>Preserve the best part and the original constraints. Fix the biggest problem. Show the exact before and after, and tell me which frame or measurement will prove the fix.</p>
+</blockquote>
+<h2>4   Test it in the scene</h2>
+<blockquote>
+<p>My observation is [what I saw at a specific frame or from a named camera]. Explain two possible causes. Give one quick test to distinguish them before changing anything else.</p>
+</blockquote>
+<h2>5   Compare and finish</h2>
+<blockquote>
+<p>Score A and B using the same checks. Keep the better version even if it is the earlier one. Give the final script or shot plan in order, with an action, timing, camera decision and check for each beat. Flag any missing evidence.</p>
+</blockquote>
+<p>If all five categories can be judged, add the five scores for a total out of 10. If one is unknown, leave the total open. Ask a fresh viewer what happened without explaining it first. Record that answer in Review log.csv.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part2"><div class="flag">World Building &nbsp; / &nbsp; Test a revision</div><h1>Turn feedback into a change</h1>
+<p>Here is a practice case for World Building. Treat the observation as an example until you see the problem in your own work.</p>
+<p><strong>A · What went wrong</strong><br />
+The keeper fits but the case passes through a strap.</p>
+<p><strong>B · Smallest useful change</strong><br />
+Move the route inward before narrowing the prop.</p>
+<p><strong>Test both versions</strong><br />
+What is the smallest gap to hardware along the route?</p>
+<h2>Get a useful answer</h2>
+<p>A request such as “make this professional” gives the assistant no way to choose a fix. Give it the actual problem and make it keep everything else stable.</p>
+<blockquote>
+<p>I am working on World Building. The keeper fits but the case passes through a strap. Move the route inward before narrowing the prop. Keep the original timing, scale and camera unless one of those is the specific control that needs to change. Give me the steps for a copy of my scene or plan. What is the smallest gap to hardware along the route? State what you cannot see.</p>
+</blockquote>
+<p>If the answer invents scene details, send a drawing, a screenshot of the relevant part or typed measurements. Crop out personal information. An assistant that cannot inspect images can still reason about data you type.</p>
+<h2>Keep a short record</h2>
+<ol>
+<li>Open <strong>Review log.csv</strong> in a spreadsheet. In row A record the original draft, the exact frame or view and the problem. Give each category a score only if you have evidence.</li>
+<li>Duplicate the project or document as B. Record one change. Repeat the same check. Do not keep a revision just because the assistant likes it.</li>
+<li>If B fixes one problem and creates another, return to A. Reduce the size of the change and test C. A smaller correction is often easier to judge.</li>
+<li>Keep the winning script, screenshots, frame rate and the prompt that produced it. When a new chat forgets the scene, paste that summary alongside the skill.</li>
+</ol>
+<p><strong>Finish when</strong> you can explain what improved and show where it improved. If you cannot see a difference, keep the simpler version.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part3"><div class="flag">World Building &nbsp; / &nbsp; Workshop vocabulary</div><h1>Build a world a character can use</h1>
+<p>A <strong>blockout</strong> is a simple version of the set. It settles scale, paths and camera placement before detailed modelling. <strong>Silhouette</strong> is the outer contour. A tower reads as a beacon when its lantern and roof stand apart from the skyline. <strong>Set dressing</strong> means props that explain who uses the place.</p>
+<h2>Detail in three sizes</h2>
+<ol>
+<li><strong>Large forms.</strong> Open a working copy of Beacon.blend. Find the pier, crate opening and tower. In Solid shading hide distracting details. Ask where the keeper is going. Make the route readable from Arrival before adding anything.</li>
+<li><strong>Construction.</strong> Give the deck boards thickness. A small bevel rounds an edge so light can catch it. Put iron straps around the crate, place bolts where parts meet and give ropes a post to wrap around. Keep contact with the deck.</li>
+<li><strong>Surface detail.</strong> Put darker damp wood near water, polished wear on the walking line and rust below fasteners. Make grain run along each plank. Adding scratches everywhere weakens the story.</li>
+</ol>
+<h2>Test the route, then the picture</h2>
+<p>The inside wood faces are 1.15 m either side of centre. A 0.90 m case centred at X 0.60 reaches X 1.05 on the right. Only 0.10 m remains. Move the centre to 0.30 and the case reaches 0.75. The right gap becomes 0.40 m. Subtract any protruding straps and check the hands as well.</p>
+<p>Use Survey to find overlaps. Return to Arrival to judge whether the route feels obvious. An overhead view can hide the fact that a post blocks the light from the walking view.</p>
+<blockquote>
+<p>Check this sketch from both viewpoints. List one scale error, one blocked sightline and one missing connection between objects. If the sketch cannot show a measurement, ask for the dimension.</p>
+</blockquote>
+<p>The starter set uses simple materials. The texturing and lighting steps in this guide are exercises you can add to a copy.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part4"><div class="flag">World Building &nbsp; / &nbsp; Draw in Krita</div><h1>Give a character a clear pose</h1>
+<p>Krita is an optional drawing tool. You can also sketch on paper. Start with an original character you can redraw. For a first pass, a head, simple jacket, hands and one readable prop are enough.</p>
+<h2>Make three views agree</h2>
+<ol>
+<li>Start a 2048 × 2048 pixel transparent canvas for one drawing. Save a .kra master. Put the pose sketch, final outline, flat colours and shadow on separate layers. Name the layers so you can turn them off independently.</li>
+<li>Draw the front. Mark the top of the skull, eye line, shoulders, hips and soles on a temporary guide layer. Duplicate the group for the side view and again for the back. Keep those five heights consistent. The profile needs a projecting nose and a believable heel. On the back, show the jacket seam and hide the face.</li>
+<li>Put the same prop in the same hand across views. Label the character’s left and right from their own perspective. In a front view their right hand appears on the viewer’s left.</li>
+<li>Test three poses. Show the intention, the surprise and the decision. <strong>Negative space</strong> is the visible gap around limbs. Leave a gap between an arm and the body so the gesture survives at phone size.</li>
+</ol>
+<h2>Take the drawing into Blender</h2>
+<p>Keep the layered master. Hide the guide and background layers, export one view at a time as PNG with transparency, then reopen a PNG to check the edges. In Blender use Add → Image → Reference to line up a model in the viewport. A reference image will not appear in a final render.</p>
+<p>For a visible flat character, use a plane with UVs and an image texture. Connect colour to Base Color and alpha to the shader’s Alpha input. Set the appropriate transparency method for your renderer. Check a test frame against a dark and a light background. For a full turn, use separate views or a model with depth.</p>
+<p><strong>If it feels stiff</strong>, move the eyes before the head, let the body follow, and keep the supporting foot planted. Watch without sound before adding extra facial detail.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part5"><div class="flag">World Building &nbsp; / &nbsp; World and surfaces</div><h1>Give surfaces a reason to look different</h1>
+<p><strong>Modelling</strong> gives an object its shape. <strong>Texturing</strong> places colour and surface variation on that shape. <strong>Shading</strong> determines how it responds to light. <strong>PBR</strong> stands for physically based rendering. A PBR material uses measured or plausible surface properties. It cannot make a paper-thin wall look thick in silhouette.</p>
+<h2>Build from large to small</h2>
+<p>Block the floor, path, doorway and main prop. Put a person-sized guide in the scene. Check that soles touch the floor and the actor can turn. Add depth to doorways and edges to panels. Finish with details that show use, such as worn paint on a handle. A colour-only render can hide floating objects. Inspect a side view as well.</p>
+<h2>Connect a material in Blender</h2>
+<p>Select the mesh. For a simple new prop, apply scale on a working copy before adding a bevel. Avoid applying transforms blindly to animated or rigged assets. In Edit Mode select the faces and unwrap them. A <strong>UV map</strong> tells the flat texture where to land. A checker pattern should have roughly square cells of a consistent size.</p>
+<table>
+<thead>
+<tr>
+<th>Map</th>
+<th>Input on Principled BSDF</th>
+<th>Setting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base colour</td>
+<td>Base Color</td>
+<td>sRGB for ordinary colour images</td>
+</tr>
+<tr>
+<td>Roughness</td>
+<td>Roughness</td>
+<td>Non-Color. White is rougher.</td>
+</tr>
+<tr>
+<td>Metalness</td>
+<td>Metallic</td>
+<td>Non-Color. Bare metal near 1, wood near 0.</td>
+</tr>
+<tr>
+<td>Normal</td>
+<td>Normal through a Normal Map node</td>
+<td>Non-Color. Use an OpenGL tangent normal map.</td>
+</tr>
+<tr>
+<td>Height</td>
+<td>Height on a Bump node, then Normal</td>
+<td>Non-Color. Use a small distance first.</td>
+</tr>
+</tbody>
+</table>
+<p>If using both normal and bump, feed the Normal Map output into Bump’s Normal input, then Bump into the shader. Neither creates a new outer silhouette. Model the chipped corner if the camera sees its edge.</p>
+<p><strong>No maps available?</strong> Start with a flat colour and roughness. Wood at 0.55 and metal at 0.25 are useful starting roughness values. Use your own or properly licensed textures. Check the material scale before buying any assets.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part6"><div class="flag">World Building &nbsp; / &nbsp; Day and night</div><h1>Make a daylight take and a night take</h1>
+<p>Use the same pose and camera for both. Save separate copies. In Blender, Solid shading is useful for checking shapes. For the lighting pass switch to Rendered view, or use Material Preview with Scene Lights and Scene World enabled. The default preview environment can conceal a missing light.</p>
+<h2>Natural daylight</h2>
+<p>Start with a Sun light. Rotate it so the lit side of the subject separates from a darker background. A Sun’s direction matters. Moving it closer does not brighten it. A small angle around 0.5° creates a crisp clear-day shadow. Increase the angle for softer edges. A world colour or sky contributes fill so shadow detail stays readable.</p>
+<p>For an overcast feel, soften the shadows and let a broad sky or large area source do more of the work. A tiny hard light directly above the face can bury the eyes. Move the main light to one side and check the nose shadow.</p>
+<h2>Night with a visible source</h2>
+<p>Try a warm lantern and a cooler, weaker sky. Put a small area or point light close to the lantern so the ground and nearby hand receive its colour. Keep the lamp housing from blocking the light. A bright emissive surface alone may not illuminate nearby objects in your renderer.</p>
+<p>Let the near side of the face pick up the warm colour. Keep a patch of cooler light on the path so we can see where the actor is headed. If every surface turns blue, reduce the cool fill before increasing brightness.</p>
+<h2>Compare without guessing</h2>
+<ol>
+<li>Keep the same camera and view transform for the comparison. Write down exposure. Change one light parameter at a time.</li>
+<li>Shrink each image to phone size. Find the face, the hero prop and the direction of travel. If all three compete equally, darken the least important area.</li>
+<li>Inspect where the feet touch the ground. A missing shadow can mean the foot is floating, the light is blocked or shadow casting is disabled. Check geometry first.</li>
+</ol>
+<p>Use these as starting setups. Light energy depends on scene units, distance, exposure and renderer. A value copied from a different scene is only a guess.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part7"><div class="flag">World Building &nbsp; / &nbsp; Blender basics</div><h1>From a plan to moving frames</h1>
+<p><strong>Frame rate</strong> tells you how many pictures play each second. <strong>Keyframes</strong> store a value at a time. Blender calculates the frames between them through <strong>interpolation</strong>. The example below uses 24 fps. The workshop target is a static layout viewed from two cameras. For a still scene or a writing exercise, this moving test is optional.</p>
+<h2>Your first motion test</h2>
+<ol>
+<li>In a new file keep the cube. Save a practice copy. In Output Properties choose 24 fps, start frame 1 and end 48. Set a small test size such as 540 × 960 for portrait or 960 × 540 for landscape.</li>
+<li>At frame 1 select the cube. Press N over the 3D Viewport. In Item set X Location to −1 m. Hover the Location field and press I. A coloured field and a timeline marker confirm a key.</li>
+<li>At frame 25 set X to 1 m and insert a second Location key. Return to 1 and press Space. If playback stays still, check that there are two keys on the same object at different frames.</li>
+<li>In the Graph Editor select the two X Location keys. Press T to choose Linear for constant speed or Bézier for adjustable easing. To hold a pose, use Constant until the next change. Compare at normal speed.</li>
+</ol>
+<h2>Frame the action</h2>
+<p>Numpad 0 opens the active camera view. With no number pad use View → Cameras → Active Camera. Select the camera in the Outliner to change its transform or lens. If the subject is cut off, move the camera back before stretching the subject.</p>
+<p>Under Output choose a new empty folder. Use PNG, RGB and a file prefix of <strong>shot_</strong>. Test a single frame first. When satisfied, use Render → Render Animation to write numbered frames. For this exercise expect shot_0001.png through shot_0048.png. Check the first, middle and last images. Keep the sequence for recovery.</p>
+<p>A text assistant can help plan the keys. You still have to set them or use an agent that actually controls Blender.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part8"><div class="flag">World Building &nbsp; / &nbsp; AI captions</div><h1>Ask your assistant for captions</h1>
+<p>Use the final recording and locked picture. A script alone has no exact speaking times. If the assistant cannot inspect audio, supply timestamps or ask for a rough draft to time manually. Captions are optional for silent exercises.</p>
+<h2>Paste this request</h2>
+<blockquote>
+<p>Make UTF-8 SubRip captions for my final video. Use only the supplied speech and relevant sounds. Keep the original language and names. Use at most two short lines per cue. Break at natural phrases. Number from 1 and leave a blank line between cues. Use hours, minutes, seconds and comma milliseconds. Keep starts increasing, ends after starts and no overlaps. If audio or timing is missing, tell me and label the draft approximate. Return plain SRT without a code fence when ready.</p>
+</blockquote>
+<p>Paste your timed transcript after that message or attach media if supported. Check spelling, names, prices and units against the audio. Save the text in a plain text editor as <strong>captions.srt</strong>, encoded in UTF-8. On Windows choose All files to avoid an extra .txt extension.</p>
+<h2>See the format</h2>
+<pre><code>1
+00:00:00,000 --&gt; 00:00:01,800
+Will the case fit?
+</code></pre>
+<p>Open <strong>Caption sample.srt</strong> for the complete formatting exercise. These are invented practice lines for this topic, not a transcript. Match the timing to your own clip. The World Building example imagines a short walkthrough of a still set.</p>
+<h2>Test the timing</h2>
+<p>If frame 1 starts at zero, frame 25 at 24 fps begins at 1.000 s. To find a frame’s start subtract the starting frame, then divide by fps. A cue ending after frame 24 may end at 00:00:01,000.</p>
+<p>Load the SRT as subtitles in your player. Watch once muted and once with sound. Check that a cue does not reveal a punchline early. Ask the assistant to split a crowded cue at a pause, then replay that section. If the words drift progressively later, check the edit version and frame rate before moving all the cues.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part9"><div class="flag">World Building &nbsp; / &nbsp; Export with FFmpeg</div><h1>Make and check an MP4</h1>
+<p>This optional example assumes FFmpeg with libx264, FFprobe and a terminal. Get the tools through ffmpeg.org or a trusted package manager. Run <strong>ffmpeg -version</strong> and <strong>ffprobe -version</strong> to check availability. If the terminal is unfamiliar, use your video editor’s image sequence import and export an H.264 MP4 at the same frame rate.</p>
+<h2>1   Assemble the frames</h2>
+<p>Open a terminal in the folder containing shot_0001.png and the rest of the numbered images. On Windows open that folder in Explorer and choose Open in Terminal. Use the following as one line in PowerShell, macOS Terminal or a Linux shell. Replace 24 if your project uses a different rate.</p>
+<pre><code>ffmpeg -n -framerate 24 -start_number 1 -i &quot;shot_%04d.png&quot; -c:v libx264 -crf 18 -pix_fmt yuv420p -movflags +faststart &quot;silent.mp4&quot;
+</code></pre>
+<p><strong>-n</strong> refuses to overwrite a file. Use a fresh output name for another take. <strong>%04d</strong> reads four-digit numbers. Keep an unbroken sequence, identical image sizes and even width and height. The output here is silent.</p>
+<h2>2   Add an optional voice track</h2>
+<p>Use a recording you own. Trim or pad the recording in your editor to match the picture first and save it as voice.wav. Keep the working files in one folder.</p>
+<pre><code>ffmpeg -n -i &quot;silent.mp4&quot; -i &quot;voice.wav&quot; -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart &quot;final.mp4&quot;
+</code></pre>
+<h2>3   Inspect the delivery</h2>
+<pre><code>ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate:format=duration &quot;final.mp4&quot;
+</code></pre>
+<p>For a silent version substitute silent.mp4. Check the duration against frame count divided by fps. Play the start and end, then listen for distortion and check one sync point. Keep captions.srt separate for a selectable subtitle track where supported. The commands above do not burn captions into the picture.</p>
+<a href="#contents">Back to contents ↑</a></article><article id="part10"><div class="flag">World Building &nbsp; / &nbsp; Fix common problems</div><h1>When something goes wrong</h1>
+<h2>Files and prompts</h2>
+<p><strong>A link opens a blank page.</strong> Extract the whole ZIP to a short local path. Keep filenames unchanged. Open Open Me.html from the extracted folder in a browser. For a restricted browser read AI Guide.pdf. A Markdown link may need a Markdown viewer.</p>
+<p><strong>Copy is blocked.</strong> Expand Read or select the full prompt. Click inside the text and select all, then copy. Or save the prompt as TXT and paste it manually. Check that the last section contains your actual idea before sending.</p>
+<p><strong>The AI repeats the sample.</strong> Start a new chat with the full skill and your own constraints. Say “Use the sample only to learn the method. My subject is [subject]. Give me a new shot.” If the result is vague, ask for one action per row with a measurable check.</p>
+<h2>Production</h2>
+<p><strong>The scene differs from the cover.</strong> Covers illustrate the goal. Blender 4.5 or newer for the editable blockout. The scenic cover shows the intended mood. The set is a scale and layout study. Compare the contents with the workshop map and the included lesson before trying to reproduce a finished illustration.</p>
+<p><strong>Missing objects or a pink surface.</strong> Check which scene is open and whether the object is hidden in the Outliner. Pink often means an image texture is missing. Reopen the untouched file. For a texture you added, use File → External Data → Find Missing Files and choose your texture folder.</p>
+<p><strong>Playback stutters or the driver stops.</strong> Save a copy. Use Solid view and step one frame at a time. Lower the preview resolution or samples for a test. Avoid rerunning a failing full render. Save the error and check device memory and the supported driver for your Blender version.</p>
+<p><strong>FFmpeg stops early.</strong> Check the first missing number in the image sequence. If the name, start frame or extension differs, adapt the command. If the output exists, choose a new name.</p>
+<p><strong>Still stuck?</strong> Record the kit, software version, exact step, expected result, actual result and the last error. Share a cropped screenshot through the support contact on your order. Remove personal details, keys and order identifiers before asking a public forum.</p>
+<a href="#contents">Back to contents ↑</a></article></main>
+ <script>document.querySelectorAll('blockquote,pre').forEach(box=>{let child=box.firstElementChild,source=child.innerText.trim(),btn=document.createElement('button');btn.type='button';let label=box.tagName==='PRE'?'Copy text':'Copy prompt';btn.textContent=label;box.append(btn);btn.onclick=async()=>{try{await navigator.clipboard.writeText(source);btn.textContent='Copied'}catch{let r=document.createRange();r.selectNodeContents(child);let s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected · use Copy'} setTimeout(()=>btn.textContent=label,3000)}})</script></body></html>

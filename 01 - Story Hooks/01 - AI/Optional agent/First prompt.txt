@@ -1,0 +1,5 @@
+Use the attached Story Hooks skill for this brief. A baker suddenly turns a birthday cake upside down. Make it a silent 20-second short about saving a surprise. Use one kitchen table and keep the cake intact.
+
+Return a five-beat shot plan with one visible clue, two opening variations and a silent test.
+
+State which details are assumed and which you checked.

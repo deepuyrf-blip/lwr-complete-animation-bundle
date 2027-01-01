@@ -1,0 +1,5 @@
+Use the attached Character Acting skill for this brief. A courier hears a tiny knock from a parcel just after lifting it. Plan a silent four-second performance at 24 fps. End with the courier putting an ear to the box.
+
+Return a 96-frame exposure sheet with gaze, contact, weight shifts and an ending hold.
+
+State which details are assumed and which you checked.

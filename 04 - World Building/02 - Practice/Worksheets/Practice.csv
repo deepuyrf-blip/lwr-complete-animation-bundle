@@ -1,0 +1,7 @@
+Check,Measured value,What to inspect,Your change,Observed result
+Deck,Z 0.07 m,Stand the reference on the planks.,,
+Entry,Y -1 m,Read the striped tower from Arrival.,,
+Crates,X ±1.15 m inside,Check the strap depth separately.,,
+Test case,X 0.60 ± 0.45 m,Right margin 0.10 m before hardware.,,
+Second pass,X 0.30 ± 0.45 m,Right margin 0.40 m before hardware.,,
+Exit,Y 5 m,Check the full route from Survey.,,

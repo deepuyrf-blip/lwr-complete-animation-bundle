@@ -1,0 +1,17 @@
+First frame,Last frame,FPS,Cue,Leading control,Review
+1,6,24,Ready,Coat,Separate glove and parcel
+7,9,24,Notice,Eye,Hold head
+10,13,24,Follow,Head,Maintain gaze
+14,21,24,Commit,Chest,Arc glove
+22,26,24,Contact,Glove,Hold parcel
+27,32,24,Brace,Coat,Dip before lift
+33,37,24,Lift,Parcel,Grip maintained
+38,39,24,Sneeze,Parcel,Body lags
+40,42,24,Catch,Eye,Return to lifted height
+43,47,24,Recoil,Head,Grip maintained
+48,57,24,Freeze,Chest,Hold
+58,69,24,Decide,Eye,Return toward parcel
+70,73,24,Set down,Parcel,Shelf contact
+74,83,24,Release,Glove,Leave visible gap
+84,95,24,Listen,Head,Lean ear closer
+96,96,24,Hold,Eye,Quiet finish

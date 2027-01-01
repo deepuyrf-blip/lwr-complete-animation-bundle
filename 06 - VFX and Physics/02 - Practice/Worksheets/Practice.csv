@@ -1,0 +1,8 @@
+Frame,Action,Measurement or check,Your change,Observed result
+21,Last gap,Centre 0.74345 m. Gap 0.22345 m.,,
+22,First pulse,Centre 0.52 m. Gap 0 m.,,
+23,Lift,Inspect the renewed gap.,,
+25,Second pulse,3 / 30 = 0.10 s after contact.,,
+32,Rebound,Centre 1.065 m. Height above contact 0.545 m.,,
+42,Second touch,Centre returns to 0.52 m.,,
+52,Third touch,Keep the next arc smaller.,,

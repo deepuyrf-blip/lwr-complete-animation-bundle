@@ -1,0 +1,5 @@
+Use the attached Lighting and Materials skill for this brief. A moving camera crosses a red enamel radio. Keep its brass needle clear of the main reflection. Give me a one-light comparison and three material tests for the shell.
+
+Return a controlled lighting test, a material settings table and frame numbers to inspect.
+
+State which details are assumed and which you checked.

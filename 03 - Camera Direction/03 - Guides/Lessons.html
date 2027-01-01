@@ -1,0 +1,161 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Camera Direction · Raunak Yadav</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;color:#172224;font:17px/1.62 system-ui;--accent:#a6c5ff}main{max-width:990px;margin:auto;padding:26px 5% 90px}header,footer{display:flex;justify-content:space-between;gap:18px;text-transform:uppercase;font:bold 12px/1.4 monospace;letter-spacing:.1em}section{background:var(--accent);margin:22px 0;display:grid;grid-template-columns:2fr 1fr;padding:5%;align-items:center;border-radius:16px}svg{width:100%}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}section h1{font-size:clamp(34px,5vw,62px);margin:0 0 15px}section p{margin:0;max-width:445px}article{margin-top:38px;overflow-wrap:anywhere}article h1{font-size:33px}article h2{margin-top:2em;font-size:25px}article h3{margin-top:1.7em}a{color:#005d59;text-underline-offset:3px}nav{display:flex;gap:8px;flex-wrap:wrap}nav a,button{background:#172224;color:white;padding:9px 14px;font:bold 14px system-ui;text-decoration:none;border:0;border-radius:7px;cursor:pointer}nav a:hover,nav a.on,button:hover{background:var(--accent);color:#172224}pre,blockquote{white-space:pre-wrap;overflow-wrap:anywhere;background:white;border-left:5px solid var(--accent);padding:18px;margin:20px 0}pre{font-size:14px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:15px;min-width:530px}th,td{padding:11px;border-bottom:1px solid #c7c7bc;text-align:left;vertical-align:top}th{background:#e7e8df}img{max-width:100%}label{display:block;font-weight:bold}textarea{display:block;width:100%;margin:6px 0 16px;border:1px solid #adafa7;border-radius:8px;padding:12px;font:inherit}footer{border-top:1px solid;margin-top:50px;padding-top:20px}li{margin-bottom:6px}
+@media(max-width:620px){section{grid-template-columns:1fr}svg{max-width:160px;margin:18px auto 0}main{padding:16px}body{font-size:16px}}@media print{nav,button,svg{display:none}section{display:block}table{min-width:0;font-size:11px}tr,blockquote{break-inside:avoid}}
+section{background:#121318;color:#ffdc98;grid-template-columns:1.4fr 1fr;gap:24px;padding:3.6%;overflow:hidden}section .art{display:block;min-width:0}section img{display:block;width:100%;border-radius:6px}nav a{line-height:1.45}blockquote{margin:1.2em 0;border-left:3px solid #9a7254;padding:0 1.1em}section h1{overflow-wrap:anywhere}a:focus-visible,button:focus-visible{outline:3px solid #d95b31;outline-offset:3px}article>p,article>ol,article>ul{max-width:70ch}section h1{font-size:clamp(30px,4.5vw,52px)}@media(max-width:650px){section{grid-template-columns:1fr;gap:12px;padding:18px}section .art{max-width:150px}section p{font-size:15px}article h1{font-size:29px}nav a{padding:9px 10px}main{padding-bottom:64px}}@media print{section .art{display:none}} aside.welcome{display:flex;gap:18px;align-items:center;justify-content:space-between;margin:0 0 20px;background:white;border:1px solid #17222420;border-radius:14px;padding:17px 20px}.welcome p{font-size:15px;line-height:1.4;margin:5px 0 0}.launch{color:white;background:#172224;border-radius:99px;white-space:nowrap;padding:11px 20px;text-decoration:none;font-size:15px;font-weight:700}.launch:hover{background:#235251}.extras{margin:12px 0 0;font-size:15px;display:flex;gap:14px;flex-wrap:wrap}nav a.on{box-shadow:0 0 0 1px #20190025}article[hidden]{display:none}section h1{overflow-wrap:anywhere}@media(max-width:620px){aside.welcome{display:grid;gap:13px}.launch{justify-self:start}section h1{font-size:clamp(25px,7.4vw,32px)}header{font-size:10px;letter-spacing:.05em}}@media print{aside.welcome,.extras{display:none}}</style><main><div style="padding:10px 0;font:600 14px/1.5 system-ui"><a style="color:inherit;text-decoration:underline" href="../Open%20Me.html">← Quick start</a></div><header><span>Animation Field Notes</span><span>Volume 03 / 06</span></header>
+<section><div><h1>Camera Direction</h1><p>Choose a lens and a reveal angle that guide attention.</p></div><a class="art" href="Notes/Resources/Cover.webp" aria-label="View full cover"><img alt="A miniature bellhop reaches for a brass token framed by the camera’s viewfinder." src="Notes/Resources/Cover.webp"></a></section><aside class="welcome"><div><strong>Use the Camera Direction AI skill</strong><p>Works best in Blender. Animated camera · 72 frames · 24 fps</p></div><a class="launch" href="Notes/AI%20Guide.html">Open AI guide →</a></aside><nav><a href="#n0">Start Here</a><a href="#n1">01 Token</a><a href="#n2">02 Framing</a><a href="#n3">03 Review</a><a href="#brain">Brain</a><a href="#plan">My shot plan</a></nav><div class="extras"><a href="Studio%20handbook.html"><strong>Studio handbook</strong></a><a href="Studio%20handbook.html#part1">5 review prompts</a><a href="AI%20Guide.pdf">Full PDF</a><a href="Notes/AI%20Guide.md">Markdown guide</a><a href="../01%20-%20AI/Optional%20agent/lws-camera-direction/SKILL.md" download>SKILL.md</a><a href="../02%20-%20Practice/Worksheets/Practice.csv" download>Practice sheet</a></div>
+<article id="n0" hidden><h1>Camera Direction</h1>
+<p><strong>Raunak Yadav</strong> · Blender · 24 fps · 15-minute exercise</p>
+<p>Open <a href="../02%20-%20Practice/Token.blend">Token.blend</a> in Blender 4.5 or newer to study the finished camera rig. The file opens on frame 30. Return to frame 1 with Shift + Left Arrow and play the move. Use the overlapping circles icon in the viewport header to show overlays. For practice, rebuild the shot in a fresh file.</p>
+<p>Make a brass token slide towards a slot. Show the destination just early enough for a viewer to predict the drop. You will animate a camera, a target and one prop in a three-second vertical shot.</p>
+<ol>
+<li><a href="#n1">Build the shot</a> using the numbered coordinates.</li>
+<li><a href="#n2">Direct attention</a> by changing one control at a time.</li>
+<li><a href="#n3">Score the result</a> using a reusable worksheet.</li>
+</ol>
+<p>Keep <a href="../02%20-%20Practice/Keys.csv">the key sheet</a> beside Blender. Each row records a world position in metres. The sheet is a reference for manual keying. No add-ons required.</p>
+<p><strong>First question</strong> · Pause before the drop. Can someone point to the destination while the token still moves? If they only notice the slot after the token vanishes, fix the composition first.</p>
+<h2>Workshop files</h2><ul><li><a href="../02%20-%20Practice/Keys.csv">Keys.csv</a></li><li><a href="../02%20-%20Practice/Token.blend">Token.blend</a></li></ul><h2>Use this on another shot</h2><p>Open the <a href="#brain">Camera Direction Brain</a> for a worked example, a review test and a reusable brief.</p><p>The cover illustrates the reveal. Token.blend contains a camera rig, a token and a slot.</p></article><article id="n1" hidden><h1>The last token</h1>
+<p><a href="#n0">Home</a> · <a href="../02%20-%20Practice/Keys.csv">Key sheet</a></p>
+<h2>Stage</h2>
+<p>Set the output to 1080 × 1920, frames 1–72 at 24 fps. Use metres and XYZ order. The lens looks from negative Y toward positive Y. Positive X moves right.</p>
+<p>Make two cube slabs, both 1.5 m deep and 0.2 m thick, centred at Y 0 and Z −0.10. For the left slab set X −0.85 and width 3.58. For the right set X 1.975 and width 1.025. The slot now runs from X 0.94 to 1.4625. Leave open space underneath.</p>
+<p>Add a cylinder with 48 vertices, radius 0.16 m, depth 0.06 m, axis Z. Give it a warm yellow material. The slabs should be dark blue. Use Solid shading with Material colour. Add a narrow orange stripe on the right slab at X 1.50 to mark the far lip.</p>
+<h2>Animate</h2>
+<ol>
+<li>Name the cylinder Token. Add a Plain Axes empty called Aim. Add a camera with 36 mm sensor width, Auto fit and 42 mm lens. Set it as the scene camera.</li>
+<li>Give the camera a Track To constraint targeting Aim. Use negative Z for Track and Y for Up. Keep camera rotation unkeyed.</li>
+<li>Enter each <a href="../02%20-%20Practice/Keys.csv">key sheet</a> row at its frame. Hover over Location and press I for each of the three objects. Check that all three XYZ channels received keys.</li>
+<li>Start with linear interpolation. In the Graph Editor soften the camera and Aim using Bezier interpolation with Auto Clamped handles. Leave the token linear in X until it clears the lip. The token centre reaches X 1.20, leaving about 10 cm on either side.</li>
+<li>Enter camera view. Scrub to 1, 30, 50 and 60. Look for an opening close-up, visible destination, unsupported token and disappearance, in that order.</li>
+</ol>
+<p>This is stylized timing. The token travels horizontally beyond the edge for a short beat. For a more physical fall, start the descent as the centre crosses X 0.94 and check edge intersection in side view.</p>
+</article><article id="n2" hidden><h1>Two controls for one reveal</h1>
+<p><a href="#n0">Home</a></p>
+<p>Camera location changes which surfaces overlap. Aim changes where they land inside the frame. Save a copy of the first setup before trying these variations.</p>
+<h2>The comparison</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Pass</th>
+<th>One change</th>
+<th>Observe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A · Chase</td>
+<td>Match Aim X to Token X through frame 50</td>
+<td>The token stays close to centre and the slot enters later.</td>
+</tr>
+<tr>
+<td>B · Predict</td>
+<td>Restore the supplied Aim keys</td>
+<td>The moving token shifts left as space opens on the right.</td>
+</tr>
+<tr>
+<td>C · Wait</td>
+<td>Hold the camera at its frame 30 position through frame 72</td>
+<td>The moving prop carries the ending. Check whether its final position stays readable.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Take the earliest frame on which you can identify both lips. Subtract it from the first unsupported frame. Divide by 24 to measure prediction time. For this drill, aim for at least eight frames of readable warning.</p>
+<h2>Fix the shot</h2>
+<ul>
+<li><strong>Token exits left</strong> · Reduce Aim X by 0.10 m at the widest separation. Recheck the right edge before altering the lens.</li>
+<li><strong>Slot looks like a seam</strong> · Raise camera Z by 0.35 m at frames 30 and 50. The opening should show a wider gap from above.</li>
+<li><strong>The camera nods into the hole</strong> · Keep Aim Z on the tabletop after frame 50. The disappearance should leave a visible absence.</li>
+<li><strong>Travel feels weightless</strong> · Place a thin fixed marker at the front edge of the table. Compare its apparent speed with the rear edge. Remove it if it competes with the token.</li>
+</ul>
+<p>For a leftward version mirror the X values of both slabs, the stripe, the camera, the token and Aim. Keep Y unchanged. Decide which side needs empty space before touching the keys.</p>
+</article><article id="n3" hidden><h1>Shot review card</h1>
+<p><a href="#n0">Home</a></p>
+<p>Duplicate this note for every important reveal. Write a prediction before playing the shot and compare it with an actual viewer response.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>My answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opening object and identifying feature</td>
+<td></td>
+</tr>
+<tr>
+<td>Moving direction on screen</td>
+<td></td>
+</tr>
+<tr>
+<td>Detail that hints at the consequence</td>
+<td></td>
+</tr>
+<tr>
+<td>Earliest frame both objects read</td>
+<td></td>
+</tr>
+<tr>
+<td>Frame of irreversible action</td>
+<td></td>
+</tr>
+<tr>
+<td>Warning length in seconds</td>
+<td></td>
+</tr>
+<tr>
+<td>Final image to hold</td>
+<td></td>
+</tr>
+<tr>
+<td>One change for the next pass</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Silent review</h2>
+<ul>
+<li>[ ] Watch once at normal speed, with overlays hidden.</li>
+<li>[ ] At quarter display size the opening object still has a clear silhouette.</li>
+<li>[ ] Ask a viewer what they thought would happen before the drop. Record their words.</li>
+<li>[ ] Scrub two frames either side of the lip crossing. Check contact and sudden acceleration.</li>
+<li>[ ] Check that the empty space at the end is where the action happened.</li>
+</ul>
+<h2>AI review prompt</h2>
+<blockquote>
+<p>I am blocking a vertical shot in Blender at [fps]. The viewer should predict [event] before frame [number]. Here are my camera, target and prop coordinates [paste rows] and my viewer's response [quote]. Find the first likely ambiguity. Suggest one change to Aim and one alternative change to camera position. For each, give the frame, axis, increment in metres, intended result and one risk. Mark conclusions that require seeing the viewport. Keep the story and lens fixed.</p>
+</blockquote>
+<p><strong>Transfer exercise</strong> · Replace the token with a suitcase approaching a closing lift. Reuse the warning interval. Decide whether the camera should follow the suitcase or hold on the narrowing gap.</p>
+</article>
+<article id="brain" hidden><h1>Camera Direction Brain</h1>
+<p><strong>A camera move earns its place when it changes what the viewer knows.</strong></p>
+<p>Use this note on a new shot. The brief at the end is optional. Fill in the brackets, then use it with an assistant or a collaborator.</p>
+<h2>First pass</h2>
+<p>Decide when the destination becomes visible. Mark three frames on paper, one before the clue, the first clear view of the clue and the consequence. Change the camera only after the prop motion reads.</p>
+<h2>In this workshop</h2>
+<p>At frame 30 the token is at X 0.22 m while Aim is at X 0.72 m. That half-metre lead gives the slot room to enter the shot before the token reaches it. By frame 54 the token has started to fall.</p>
+<p><a href="#n2">Open the worked lesson</a></p>
+<h2>Review the shot</h2>
+<p>Pause before the drop. Ask someone to point to where the token will go. If the slot reads too late, move the target farther ahead along the path. If it reads too early, reduce the lead.</p>
+<h2>Change one thing</h2>
+<p>Compare 35 mm and 55 mm from the same camera position. Record when the slot enters the frame. Then move the camera to match apparent token size and compare the background instead.</p>
+<h2>Reusable brief</h2>
+<blockquote>
+<p>Plan a 72-frame portrait shot at 24 fps. The moving object is [prop], the target is [destination] and the reveal should feel [emotion]. Start at 42 mm on a 36 mm sensor. Use a moving camera, a separate aim target and one prop. Keep the world axes and travel direction consistent.</p>
+</blockquote>
+<blockquote>
+<p>Give a table of frame, visible subject, camera action, aim lead, reason for moving, and what stays hidden. Identify the earliest frame at which the viewer can predict the outcome. Hold long enough to see the consequence. Use finite holds where a move would steal attention.</p>
+</blockquote>
+<blockquote>
+<p>Suggest a test changing only focal length, then one changing only the reveal timing. State the viewport checks needed before accepting either. Clearly flag any assumed dimensions.</p>
+</blockquote>
+<p><a href="#n0">Start Here</a></p>
+</article>
+<article id="plan" hidden><h1>My shot plan</h1><p>Make a copy for each shot. Download your notes before closing this page. Nothing is uploaded.</p><label>Shot name<textarea name="Shot name" rows=2></textarea></label><label>Information to hide<textarea name="Information to hide" rows=2></textarea></label><label>First lens and distance<textarea name="First lens and distance" rows=2></textarea></label><label>Camera path<textarea name="Camera path" rows=2></textarea></label><label>Reveal frame<textarea name="Reveal frame" rows=2></textarea></label><label>Continuity check<textarea name="Continuity check" rows=2></textarea></label><button onclick="save()">Download plan (.md)</button></article>
+<footer><span>Raunak Yadav</span><span>Camera Direction · Workshop 03</span></footer></main>
+<script>
+function show(){let h=location.hash||'#n0';if(![...document.querySelectorAll('article')].some(a=>'#'+a.id===h))h='#n0';document.querySelectorAll('article').forEach(a=>a.hidden=('#'+a.id!==h));document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash===h));if(location.hash)document.querySelector('nav').scrollIntoView({block:'start'})}
+function save(){let m='# Camera Direction\n';document.querySelectorAll('textarea').forEach(t=>m+='\n## '+t.name+'\n\n'+t.value+'\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([m],{type:'text/markdown'}));a.download='Camera Direction - Shot plan.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+onhashchange=show;show()
+</script></html>
